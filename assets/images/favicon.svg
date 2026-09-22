@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="vectroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E47732" />
+      <stop offset="100%" stop-color="#B54A0A" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D2A83E" />
+      <stop offset="100%" stop-color="#E47732" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Base Background Rounded Square -->
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#111416" stroke="#2D353B" stroke-width="2"/>
+  
+  <!-- Outer Technical Corner Accents -->
+  <path d="M 2 14 L 2 2 L 14 2" fill="none" stroke="#E47732" stroke-width="2.5" />
+  <path d="M 50 62 L 62 62 L 62 50" fill="none" stroke="#E47732" stroke-width="2.5" />
+  
+  <!-- Conveyor & Material Handling Dynamic Layered Rhombus Flow Geometry -->
+  <!-- Top Tier / Pallet Layer -->
+  <polygon points="32,12 48,20 32,28 16,20" fill="url(#accentGrad)" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round" />
+  
+  <!-- Middle Tier / Conveyor Belt Transfer -->
+  <polygon points="16,27 32,35 48,27 48,32 32,40 16,32" fill="url(#vectroGrad)" stroke="#111416" stroke-width="0.8" />
+  
+  <!-- Bottom Tier / Base Industrial Guide -->
+  <polygon points="16,39 32,47 48,39 48,44 32,52 16,44" fill="#596268" stroke="#111416" stroke-width="0.8" />
+  
+  <!-- Live Signal Indicator Dot -->
+  <circle cx="50" cy="14" r="3" fill="#10B981" stroke="#111416" stroke-width="1" />
+</svg>

@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-bs-theme="dark" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engineering Services &amp; Turnkey Integration | Vectro Conveyors</title>
+  <meta name="description" content="Conveyor design, system integration, high-precision laser installation, PLC/SCADA automation, legacy line upgrades, and 24/7 technical field maintenance.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/images/favicon.svg">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Custom Industrial Design System -->
+  <link rel="stylesheet" href="assets/css/industrial-theme.css">
+</head>
+<body class="bg-cad-grid">
+
+  <!-- TOP TELEMETRY BAR -->
+  <div class="telemetry-topbar">
+    <div class="container-fluid px-lg-5">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <div class="d-flex align-items-center gap-3">
+          <span><span class="status-pulse"></span> ENGINEERING DIVISION: <strong>READY FOR DISPATCH</strong></span>
+          <span class="d-none d-md-inline text-muted">|</span>
+          <span class="d-none d-md-inline" id="telemetryClock">UTC: 06:48:12 | SYS_LATENCY: 1.2ms</span>
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <span class="text-muted d-none d-lg-inline">EMERGENCY FIELD DISPATCH:</span>
+          <a href="tel:+18005559473" class="text-primary font-mono fw-bold"><i data-lucide="phone-call" class="d-inline" style="width:13px;height:13px;"></i> +1 (800) 555-WIRE</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONVEYOR MOTION BORDER -->
+  <div class="conveyor-track"></div>
+
+  <!-- STRAIGHT & CLEAN INDUSTRIAL NAVBAR -->
+  <nav class="navbar navbar-industrial sticky-top">
+    <div class="container-fluid px-lg-5">
+      <div class="navbar-container-straight">
+        
+        <!-- LOGO -->
+        <a class="navbar-brand-logo" href="index.html">
+          <div class="brand-icon-box">
+            <i data-lucide="layers" style="width: 22px; height: 22px;"></i>
+          </div>
+          <div>
+            <span class="brand-title">VECTRO<span style="color:var(--signal-orange)">.</span>FLOW</span>
+            <span class="brand-subtitle">SYSTEMS INTEGRATOR // CEMA #402</span>
+          </div>
+        </a>
+
+        <!-- DESKTOP NAVIGATION CONTENT (Straight Row: Links | RTL | Theme | CTA) -->
+        <div class="desktop-nav-content d-none d-lg-flex align-items-center gap-4">
+          <ul class="nav-links-straight">
+            <li><a class="nav-link-industrial" href="index.html">01 Home</a></li>
+            <li><a class="nav-link-industrial" href="home-2.html">02 Control Hub</a></li>
+            <li><a class="nav-link-industrial active" href="services.html">03 Services</a></li>
+            <li><a class="nav-link-industrial" href="case-studies.html">04 Case Studies</a></li>
+            <li><a class="nav-link-industrial" href="industries.html">05 Industries</a></li>
+            <li><a class="nav-link-industrial" href="contact.html">06 Contact</a></li>
+          </ul>
+
+          <div class="nav-utility-controls">
+            <!-- RTL Toggle -->
+            <button class="utility-btn rtl-toggle-btn" title="Toggle RTL / LTR Direction" aria-label="Toggle text direction">
+              <span>RTL</span>
+            </button>
+            <!-- Theme Toggle -->
+            <button class="utility-btn theme-toggle-btn" title="Toggle Light / Dark Theme" aria-label="Toggle color theme">
+              <i data-lucide="sun" style="width:17px;height:17px;"></i>
+            </button>
+          </div>
+
+          <!-- CTA -->
+          <button class="btn-industrial btn-signal-orange" data-bs-toggle="modal" data-bs-target="#assessmentModal">
+            <i data-lucide="cpu"></i> SYSTEM ASSESSMENT
+          </button>
+        </div>
+
+        <!-- MOBILE / TABLET HAMBURGER BUTTON (Right-aligned) -->
+        <button class="navbar-toggler-straight d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenuOffcanvas" aria-controls="mobileMenuOffcanvas" aria-label="Open navigation menu">
+          <i data-lucide="menu" style="width: 22px; height: 22px;"></i>
+        </button>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE OFFCANVAS DRAWER -->
+  <div class="offcanvas offcanvas-end offcanvas-industrial" tabindex="-1" id="mobileMenuOffcanvas" aria-labelledby="mobileMenuLabel">
+    <div class="offcanvas-header">
+      <div class="d-flex align-items-center gap-2">
+        <div class="brand-icon-box" style="width:34px;height:34px;">
+          <i data-lucide="layers" style="width:18px;height:18px;"></i>
+        </div>
+        <span class="brand-title fs-6">VECTRO<span style="color:var(--signal-orange)">.</span>FLOW</span>
+      </div>
+      <button type="button" class="btn-close btn-close-tech" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="index.html">01 Home Flagship</a></li>
+        <li><a class="mobile-nav-link" href="home-2.html">02 Control Hub &amp; Sizing</a></li>
+        <li><a class="mobile-nav-link active" href="services.html">03 Engineering Services</a></li>
+        <li><a class="mobile-nav-link" href="case-studies.html">04 Case Studies</a></li>
+        <li><a class="mobile-nav-link" href="industries.html">05 Industries Served</a></li>
+        <li><a class="mobile-nav-link" href="contact.html">06 Contact &amp; RFQ</a></li>
+      </ul>
+
+      <div class="border-top border-secondary pt-4">
+        <div class="d-flex align-items-center justify-content-between mb-4">
+          <span class="font-mono text-muted small">PREFERENCES</span>
+          <div class="d-flex gap-2">
+            <button class="utility-btn rtl-toggle-btn" title="Toggle RTL">RTL</button>
+            <button class="utility-btn theme-toggle-btn" title="Toggle Theme"><i data-lucide="sun"></i></button>
+          </div>
+        </div>
+
+        <button class="btn-industrial btn-signal-orange w-100 py-3" data-bs-toggle="modal" data-bs-target="#assessmentModal" data-bs-dismiss="offcanvas">
+          <i data-lucide="cpu"></i> REQUEST ASSESSMENT
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES HERO -->
+  <section class="py-5 py-lg-6 bg-blueprint-radial border-bottom border-secondary">
+    <div class="container-fluid px-lg-5 py-3">
+      <div class="row align-items-center justify-content-center g-5">
+        <div class="col-lg-10 col-xl-8 text-center">
+          <div class="section-tag mb-3 mx-auto">
+            <span class="status-pulse"></span> TURNKEY ENGINEERING SCOPE
+          </div>
+          <h1 class="display-4 fw-black text-primary text-uppercase mb-3 mx-auto text-center" style="letter-spacing: -0.03em; max-width: 860px;">
+            Precision Conveyor <span style="color:var(--signal-orange)">Engineering &amp; Integration.</span>
+          </h1>
+          <p class="lead text-muted mb-4 mx-auto text-center" style="max-width: 680px;">
+            From concept simulation to 3D laser alignment and 24/7 SCADA field maintenance, we deliver certified turnkey material handling automation tailored to rigorous manufacturing tolerances.
+          </p>
+          <div class="d-flex flex-wrap justify-content-center gap-2 mb-4 mx-auto">
+            <span class="badge-tech badge-tech-orange">SOLIDWORKS &amp; EMULATE3D</span>
+            <span class="badge-tech badge-tech-yellow">UL 508A PANEL SHOP</span>
+            <span class="badge-tech badge-tech-gray">CERTIFIED MILLWRIGHTS</span>
+            <span class="badge-tech badge-tech-green">24/7 DISPATCH SLA</span>
+          </div>
+        </div>
+        <div class="col-lg-8 col-xl-7">
+          <div class="cad-frame p-2 rounded shadow-lg mx-auto">
+            <div class="split-section-img-wrap">
+              <img src="assets/images/engineers_inspection_1.jpg" alt="Vectro Conveyor Integration Engineers">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 CORE ENGINEERING SERVICES -->
+  <section class="py-5 py-lg-6 border-bottom border-secondary bg-darkest">
+    <div class="container-fluid px-lg-5">
+      
+      <!-- 01: Conveyor Design & 3D Simulation -->
+      <div id="conveyor-design" class="row align-items-center g-5 mb-5 pb-5 border-bottom border-secondary">
+        <div class="col-lg-6">
+          <span class="badge-tech badge-tech-orange mb-2">01 // MECHANICAL &amp; DIGITAL TWIN</span>
+          <h2 class="text-primary font-heading mb-3">Custom Conveyor Engineering &amp; 3D Emulation</h2>
+          <p class="text-muted mb-4">
+            Every conveyor system begins inside our digital twin sandbox. We simulate full payload dynamics, carton friction coefficients, and high-velocity merge collisions before cutting steel.
+          </p>
+          <ul class="list-unstyled mb-4">
+            <li class="d-flex align-items-start gap-2 mb-2 text-muted small">
+              <i data-lucide="check-square" class="text-warning mt-1" style="width:16px;height:16px;"></i>
+              <span><strong>SolidWorks 3D Modeling:</strong> Exact frame FEA stress analysis, cantilever deflections, and load capacity certs.</span>
+            </li>
+            <li class="d-flex align-items-start gap-2 mb-2 text-muted small">
+              <i data-lucide="check-square" class="text-warning mt-1" style="width:16px;height:16px;"></i>
+              <span><strong>Emulate3D Physics Sandbox:</strong> Verifies sortation rates up to 40,000 PPH and eliminates bottleneck pinch points.</span>
+            </li>
+            <li class="d-flex align-items-start gap-2 text-muted small">
+              <i data-lucide="check-square" class="text-warning mt-1" style="width:16px;height:16px;"></i>
+              <span><strong>3D LiDAR Point-Cloud Scan:</strong> Sub-millimeter facility scanning to guarantee zero collision with building columns or ductwork.</span>
+            </li>
+          </ul>
+          <button class="btn-industrial btn-signal-orange" data-bs-toggle="modal" data-bs-target="#assessmentModal">
+            REQUEST 3D DESIGN CONSULTATION
+          </button>
+        </div>
+        <div class="col-lg-6">
+          <div class="cad-frame p-2 rounded shadow-lg">
+            <div class="split-section-img-wrap">
+              <img src="assets/images/roller_conveyor_1.jpg" alt="Conveyor 3D Design and Roller Fabrication">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 02: Turnkey Systems Integration -->
+      <div id="system-integration" class="row align-items-center g-5 mb-5 pb-5 border-bottom border-secondary flex-lg-row-reverse">
+        <div class="col-lg-6">
+          <span class="badge-tech badge-tech-yellow mb-2">02 // CONTROLS &amp; WMS INTERFACE</span>
+          <h2 class="text-primary font-heading mb-3">Turnkey PLC, SCADA &amp; Electrical Integration</h2>
+          <p class="text-muted mb-4">
+            We bridge mechanical hardware and enterprise software. Our UL 508A certified panel shop builds rugged control enclosures with real-time Siemens, Rockwell, and Beckhoff industrial networking.
+          </p>
+          <ul class="list-unstyled mb-4">
+            <li class="d-flex align-items-start gap-2 mb-2 text-muted small">
+              <i data-lucide="check-square" class="text-warning mt-1" style="width:16px;height:16px;"></i>
+              <span><strong>UL 508A Certified Control Panels:</strong> In-house fabrication, thermal modeling, and CSA/CE compliance.</span>
+            </li>
+            <li class="d-flex align-items-start gap-2 mb-2 text-muted small">
+              <i data-lucide="check-square" class="text-warning mt-1" style="width:16px;height:16px;"></i>
+              <span><strong>Bidirectional WMS / MES Interfacing:</strong> Sub-millisecond tracking via OPC UA, REST APIs, and Industrial Ethernet.</span>
+            </li>
+            <li class="d-flex align-items-start gap-2 text-muted small">
+              <i data-lucide="check-square" class="text-warning mt-1" style="width:16px;height:16px;"></i>
+              <span><strong>SIL 3 / PLe Functional Safety:</strong> GuardLogix safety zones, zone-isolated E-stops, and light curtain integration.</span>
+            </li>
+          </ul>
+          <button class="btn-industrial btn-industrial-yellow" data-bs-toggle="modal" data-bs-target="#assessmentModal">
+            DISCUSS PLC &amp; CONTROLS ARCHITECTURE
+          </button>
+        </div>
+        <div class="col-lg-6">
+          <div class="cad-frame p-2 rounded shadow-lg">
+            <div class="split-section-img-wrap">
+              <img src="assets/images/control_room_plc_1.jpg" alt="Turnkey PLC and SCADA Enclosures">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 03: Field Installation & Laser Alignment -->
+      <div id="installation" class="row align-items-center g-5 mb-5 pb-5 border-bottom border-secondary">
+        <div class="col-lg-6">
+          <span class="badge-tech badge-tech-orange mb-2">03 // MILLWRIGHTS &amp; FIELD ALIGNMENT</span>
+          <h2 class="text-primary font-heading mb-3">High-Precision Field Installation &amp; Laser Leveling</h2>
+          <p class="text-muted mb-4">
+            Our certified field millwrights and electrical technicians ensure flawless on-site erection. Using 3D laser trackers, we achieve ±0.5 mm frame squareness across 500+ meters of continuous run.
+          </p>
+          <ul class="list-unstyled mb-4">
+            <li class="d-flex align-items-start gap-2 mb-2 text-muted small">
+              <i data-lucide="check-square" class="text-warning mt-1" style="width:16px;height:16px;"></i>
+              <span><strong>3D Laser Frame Alignment:</strong> Eliminates belt mistracking, roller bearing strain, and premature motor wear.</span>
+            </li>
+            <li class="d-flex align-items-start gap-2 mb-2 text-muted small">
+              <i data-lucide="check-square" class="text-warning mt-1" style="width:16px;height:16px;"></i>
+              <span><strong>Turnkey Structural Mezzanines:</strong> PE-stamped engineered support steel, catwalks, and seismic tie-downs.</span>
+            </li>
+            <li class="d-flex align-items-start gap-2 text-muted small">
+              <i data-lucide="check-square" class="text-warning mt-1" style="width:16px;height:16px;"></i>
+              <span><strong>Zero-Disruption Phased Cutover:</strong> Weekend or shift-based installation strategies to protect active facility revenue.</span>
+            </li>
+          </ul>
+          <a href="contact.html" class="btn-industrial btn-cad-outline">
+            SCHEDULE SITE SURVEY &amp; ALIGNMENT
+          </a>
+        </div>
+        <div class="col-lg-6">
+          <div class="cad-frame p-2 rounded shadow-lg">
+            <div class="split-section-img-wrap">
+              <img src="assets/images/installation_field_1.jpg" alt="On-Site Millwright Conveyor Installation">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 04: Robotics & Automation -->
+      <div id="automation-robotics" class="row align-items-center g-5 mb-5 pb-5 border-bottom border-secondary flex-lg-row-reverse">
+        <div class="col-lg-6">
+          <span class="badge-tech badge-tech-yellow mb-2">04 // END-OF-LINE AUTOMATION</span>
+          <h2 class="text-primary font-heading mb-3">Robotics, Palletizing &amp; AMR Flocking</h2>
+          <p class="text-muted mb-4">
+            Transform discrete material transfer into a continuous autonomous workflow. We integrate 6-axis articulated robots for high-speed case palletizing and autonomous mobile robot (AMR) docking stations.
+          </p>
+          <ul class="list-unstyled mb-4">
+            <li class="d-flex align-items-start gap-2 mb-2 text-muted small">
+              <i data-lucide="check-square" class="text-warning mt-1" style="width:16px;height:16px;"></i>
+              <span><strong>Robotic Palletizers:</strong> FANUC &amp; ABB integration handling mixed-case SKU stacking up to 1,200 kg.</span>
+            </li>
+            <li class="d-flex align-items-start gap-2 mb-2 text-muted small">
+              <i data-lucide="check-square" class="text-warning mt-1" style="width:16px;height:16px;"></i>
+              <span><strong>AMR Fleet Docking:</strong> Autonomous mobile robot pickup/dropoff roller spurs with optical safety handshake.</span>
+            </li>
+          </ul>
+          <button class="btn-industrial btn-industrial-yellow" data-bs-toggle="modal" data-bs-target="#assessmentModal">
+            REQUEST ROBOTICS SCOPE
+          </button>
+        </div>
+        <div class="col-lg-6">
+          <div class="cad-frame p-2 rounded shadow-lg">
+            <div class="split-section-img-wrap">
+              <img src="assets/images/robotics_handling_1.jpg" alt="Industrial Robotic Palletizing and Material Handling">
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SLA TIER COMPARISON MATRIX -->
+  <section class="py-5 py-lg-6 border-bottom border-secondary bg-cad-grid">
+    <div class="container-fluid px-lg-5">
+      <div class="text-center mb-5" style="max-width: 700px; margin: 0 auto;">
+        <div class="section-tag justify-content-center">SERVICE LEVEL AGREEMENTS</div>
+        <h2 class="section-title">Support Tiers Tailored to Your Operational Risk</h2>
+        <p class="text-muted">Select from flexible maintenance agreements engineered to safeguard plant uptime and maximize system longevity.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Tier 1 -->
+        <div class="col-lg-4">
+          <div class="capability-card">
+            <span class="badge-tech badge-tech-gray mb-2">TIER 1 // ESSENTIAL</span>
+            <h3 class="text-primary mb-2">Standard Preventive</h3>
+            <p class="text-muted small mb-3">Designed for single-shift facilities with scheduled operational maintenance windows.</p>
+            <div class="fs-4 fw-bold text-primary mb-3">Quarterly <span class="fs-6 text-muted">Inspections</span></div>
+            
+            <table class="tech-spec-table mb-4">
+              <tr>
+                <td>Response SLA:</td>
+                <td>Next Business Day</td>
+              </tr>
+              <tr>
+                <td>Telemetry:</td>
+                <td>Monthly Logs</td>
+              </tr>
+              <tr>
+                <td>Laser Alignment:</td>
+                <td>Annual Verification</td>
+              </tr>
+            </table>
+            <button class="btn-industrial btn-cad-outline w-100" data-bs-toggle="modal" data-bs-target="#assessmentModal">SELECT ESSENTIAL SLA</button>
+          </div>
+        </div>
+
+        <!-- Tier 2 (Highlighted) -->
+        <div class="col-lg-4">
+          <div class="capability-card" style="border-color: var(--signal-orange); background: var(--bg-card-hover);">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge-tech badge-tech-orange">TIER 2 // HIGH-VELOCITY</span>
+              <span class="badge-tech badge-tech-yellow">POPULAR</span>
+            </div>
+            <h3 class="text-primary mb-2">Priority Automation</h3>
+            <p class="text-muted small mb-3">Engineered for 2-shift e-commerce and distribution hubs requiring high line availability.</p>
+            <div class="fs-4 fw-bold text-warning mb-3">Monthly <span class="fs-6 text-muted">Deep Audits</span></div>
+            
+            <table class="tech-spec-table mb-4">
+              <tr>
+                <td>Response SLA:</td>
+                <td>4-Hour Guaranteed</td>
+              </tr>
+              <tr>
+                <td>Telemetry:</td>
+                <td>Real-time Cloud SCADA</td>
+              </tr>
+              <tr>
+                <td>Spare Parts:</td>
+                <td>Consigned On-Site</td>
+              </tr>
+            </table>
+            <button class="btn-industrial btn-signal-orange w-100" data-bs-toggle="modal" data-bs-target="#assessmentModal">SELECT PRIORITY SLA</button>
+          </div>
+        </div>
+
+        <!-- Tier 3 -->
+        <div class="col-lg-4">
+          <div class="capability-card">
+            <span class="badge-tech badge-tech-green mb-2">TIER 3 // MISSION CRITICAL</span>
+            <h3 class="text-primary mb-2">24/7 Turnkey Care</h3>
+            <p class="text-muted small mb-3">Dedicated to 24/7 continuous process manufacturing, automotive lines, and parcel mega-hubs.</p>
+            <div class="fs-4 fw-bold text-success mb-3">24/7/365 <span class="fs-6 text-muted">Dedicated Standby</span></div>
+            
+            <table class="tech-spec-table mb-4">
+              <tr>
+                <td>Response SLA:</td>
+                <td>2-Hour Rapid On-Site</td>
+              </tr>
+              <tr>
+                <td>Telemetry:</td>
+                <td>AI Anomaly Alerting</td>
+              </tr>
+              <tr>
+                <td>Staffing:</td>
+                <td>Embedded Engineer</td>
+              </tr>
+            </table>
+            <button class="btn-industrial btn-cad-outline w-100" data-bs-toggle="modal" data-bs-target="#assessmentModal">SELECT MISSION CRITICAL</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLEAN & STRAIGHT 4-COLUMN FOOTER WITH SOCIAL ICONS -->
+  <footer class="footer-industrial">
+    <div class="container-fluid px-lg-5">
+      <div class="row g-4 mb-5">
+        
+        <!-- Column 1: Logo + Short Description -->
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <div class="brand-icon-box" style="width:36px;height:36px;">
+              <i data-lucide="layers" style="width:20px;height:20px;"></i>
+            </div>
+            <span class="brand-title fs-5">VECTRO<span style="color:var(--signal-orange)">.</span>FLOW</span>
+          </div>
+          <p class="text-muted small mb-4">
+            Complete turnkey engineering services for automated material handling, modular conveyors, high-speed sortation, and industrial SCADA automation.
+          </p>
+          
+          <!-- Prominent Social Icons -->
+          <div class="social-icon-btn-group mb-4">
+            <a href="https://facebook.com" class="social-icon-btn" aria-label="Facebook" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="https://instagram.com" class="social-icon-btn" aria-label="Instagram" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+            </a>
+            <a href="https://linkedin.com" class="social-icon-btn" aria-label="LinkedIn" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="https://twitter.com" class="social-icon-btn" aria-label="X (Twitter)" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+            </a>
+            <a href="https://youtube.com" class="social-icon-btn" aria-label="YouTube" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"></path><polygon points="10 15 15 12 10 9 10 15" fill="currentColor"></polygon></svg>
+            </a>
+          </div>
+
+          <div class="d-flex flex-wrap gap-2">
+            <span class="badge-tech badge-tech-gray">CEMA #402</span>
+            <span class="badge-tech badge-tech-gray">UL 508A</span>
+            <span class="badge-tech badge-tech-gray">ISO 9001:2015</span>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="col-6 col-lg-2">
+          <h6 class="footer-heading">Navigation</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">01 Home Flagship</a></li>
+            <li><a href="home-2.html">02 Control Hub</a></li>
+            <li><a href="services.html">03 Engineering Services</a></li>
+            <li><a href="case-studies.html">04 Case Studies</a></li>
+            <li><a href="industries.html">05 Industries Served</a></li>
+            <li><a href="contact.html">06 Contact &amp; RFQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Services -->
+        <div class="col-6 col-lg-3">
+          <h6 class="footer-heading">Services</h6>
+          <ul class="footer-links">
+            <li><a href="#conveyor-design">3D Conveyor Design &amp; Emulation</a></li>
+            <li><a href="#system-integration">PLC / SCADA Control Panels</a></li>
+            <li><a href="#installation">3D Laser Field Installation</a></li>
+            <li><a href="#automation-robotics">Robotics &amp; AMR Integration</a></li>
+            <li><a href="#maintenance-support">24/7 Field Maintenance SLA</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Contact & Business Hours -->
+        <div class="col-lg-3">
+          <h6 class="footer-heading">Integration Centers</h6>
+          <p class="text-muted small mb-2"><i data-lucide="map-pin" class="d-inline text-warning" style="width:14px;height:14px;"></i> 4800 Industrial Pkwy, Detroit, MI 48202</p>
+          <p class="text-muted small mb-2"><i data-lucide="phone" class="d-inline text-warning" style="width:14px;height:14px;"></i> +1 (800) 555-WIRE</p>
+          <p class="text-muted small mb-2"><i data-lucide="mail" class="d-inline text-warning" style="width:14px;height:14px;"></i> systems@vectro-flow.com</p>
+          <p class="text-muted small mb-3"><i data-lucide="clock" class="d-inline text-warning" style="width:14px;height:14px;"></i> Hours: Mon-Fri 07:00 - 19:00 EST (24/7 Emergency Dispatch)</p>
+        </div>
+
+      </div>
+
+      <div class="border-top border-secondary pt-4 d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <span class="text-muted small font-mono">&copy; 2026 Vectro Conveyor &amp; Material Handling Systems Integrator. All rights reserved.</span>
+        <div class="d-flex gap-3 text-muted small font-mono">
+          <a href="#" class="text-muted">Privacy Policy</a>
+          <span>|</span>
+          <a href="#" class="text-muted">Terms of Service</a>
+          <span>|</span>
+          <a href="#" class="text-muted">CEMA Compliance</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING QUICK ASSESSMENT TRIGGER -->
+  <button class="btn-industrial btn-signal-orange floating-assessment-trigger rounded-circle p-3 d-none d-md-flex align-items-center justify-content-center" style="width:56px;height:56px;" data-bs-toggle="modal" data-bs-target="#assessmentModal" title="System Assessment Console">
+    <i data-lucide="sliders" style="width:24px;height:24px;"></i>
+  </button>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button class="btn-back-to-top" aria-label="Back to Top">
+    <i data-lucide="chevron-up"></i>
+  </button>
+
+  <!-- GLOBAL SYSTEM ASSESSMENT MODAL -->
+  <div class="modal fade" id="assessmentModal" tabindex="-1" aria-labelledby="assessmentModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content modal-content-industrial">
+        <div class="modal-header modal-header-industrial">
+          <div class="d-flex align-items-center gap-2">
+            <i data-lucide="sliders" class="text-warning"></i>
+            <h5 class="modal-title font-heading text-primary" id="assessmentModalLabel">System Assessment &amp; Sizing Console</h5>
+          </div>
+          <button type="button" class="btn-close btn-close-tech" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <!-- CENTERED CLICKABLE BRAND LOGO -->
+          <div class="text-center mb-4 pb-3 border-bottom border-secondary">
+            <a href="index.html" class="d-inline-flex flex-column align-items-center text-decoration-none" title="Return to Home">
+              <div class="brand-icon-box mb-2" style="width:46px;height:46px;">
+                <i data-lucide="layers" style="width:24px;height:24px;"></i>
+              </div>
+              <span class="brand-title fs-5">VECTRO<span style="color:var(--signal-orange)">.</span>FLOW</span>
+              <span class="brand-subtitle font-mono mt-1">SYSTEMS INTEGRATOR // CLIENT &amp; SIZING PORTAL</span>
+            </a>
+          </div>
+
+          <form class="assessment-ajax-form">
+            <div class="row g-3 mb-3">
+              <div class="col-md-6">
+                <label class="form-label-tech">Required System Type</label>
+                <select class="form-select form-select-tech" required>
+                  <option value="" disabled selected>Select Material Handling System</option>
+                  <option value="belt">Modular Belt &amp; MDR Roller Conveyor</option>
+                  <option value="sorter">High-Speed Loop / Cross-Belt Sorter</option>
+                  <option value="pallet">Heavy-Duty Pallet Handling (CDLR)</option>
+                  <option value="robotics">Robotic Palletizing &amp; AMR Integration</option>
+                  <option value="overhead">Overhead Monorail / Power &amp; Free</option>
+                  <option value="turnkey">Full Turnkey Facility Retrofit</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label-tech">Target Throughput Capacity</label>
+                <input type="text" class="form-control form-control-tech" placeholder="e.g. 4,500 Units / Hour or 120 Pallets / Hr" required>
+              </div>
+            </div>
+
+            <div class="row g-3 mb-3">
+              <div class="col-md-4">
+                <label class="form-label-tech">Payload Weight (Max)</label>
+                <input type="text" class="form-control form-control-tech" placeholder="e.g. 25 kg / carton">
+              </div>
+              <div class="col-md-4">
+                <label class="form-label-tech">Approx. Line Length</label>
+                <input type="text" class="form-control form-control-tech" placeholder="e.g. 150 meters">
+              </div>
+              <div class="col-md-4">
+                <label class="form-label-tech">Environment Rating</label>
+                <select class="form-select form-select-tech">
+                  <option>Ambient Industrial (Indoor)</option>
+                  <option>Cold Storage (-25°C)</option>
+                  <option>Washdown Food Grade (SS316)</option>
+                  <option>Cleanroom (ISO Class 5)</option>
+                  <option>Explosion-Proof (ATEX / C1D1)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row g-3 mb-3">
+              <div class="col-md-6">
+                <label class="form-label-tech">Company Name</label>
+                <input type="text" class="form-control form-control-tech" placeholder="e.g. Global Logistics Corp" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label-tech">Work Email Address</label>
+                <input type="email" class="form-control form-control-tech" placeholder="engineer@company.com" required>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <label class="form-label-tech">Facility Details &amp; Operational Goals</label>
+              <textarea class="form-control form-control-tech" rows="3" placeholder="Describe package dimensions, existing bottlenecks, PLC preferences (Siemens/Rockwell), and target commissioning date..."></textarea>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center pt-2 border-top border-secondary">
+              <span class="text-muted font-mono small"><i data-lucide="shield-check" class="d-inline text-success"></i> NDA Protected &amp; CEMA Standards</span>
+              <button type="submit" class="btn-industrial btn-signal-orange">
+                <i data-lucide="send"></i> TRANSMIT ASSESSMENT DATA
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Main Script -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

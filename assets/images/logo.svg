@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 60" width="280" height="60">
+  <defs>
+    <linearGradient id="logoMarkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E47732" />
+      <stop offset="100%" stop-color="#B54A0A" />
+    </linearGradient>
+    <linearGradient id="accentLogoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D2A83E" />
+      <stop offset="100%" stop-color="#E47732" />
+    </linearGradient>
+  </defs>
+
+  <!-- Logo Mark Icon Box -->
+  <g transform="translate(6, 6)">
+    <rect x="0" y="0" width="48" height="48" rx="8" fill="#171B1E" stroke="#2D353B" stroke-width="1.5" />
+    <!-- Top Conveyor Tier -->
+    <polygon points="24,10 38,17 24,24 10,17" fill="url(#accentLogoGrad)" stroke="#FFFFFF" stroke-width="0.8" />
+    <!-- Middle Tier -->
+    <polygon points="10,23 24,30 38,23 38,27 24,34 10,27" fill="url(#logoMarkGrad)" />
+    <!-- Bottom Tier -->
+    <polygon points="10,33 24,40 38,33 38,37 24,44 10,37" fill="#596268" />
+  </g>
+
+  <!-- Brand Typography -->
+  <text x="64" y="32" font-family="'Space Grotesk', -apple-system, sans-serif" font-weight="800" font-size="21" fill="#F1F3F2" letter-spacing="1.5">
+    VECTRO<tspan fill="#E47732">.FLOW</tspan>
+  </text>
+  <text x="64" y="47" font-family="'JetBrains Mono', monospace" font-weight="600" font-size="8.5" fill="#E47732" letter-spacing="1.8">
+    SYSTEMS INTEGRATOR // CEMA #402
+  </text>
+</svg>

@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-bs-theme="dark" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engineering Case Studies &amp; Installations | Vectro Conveyors</title>
+  <meta name="description" content="Explore completed conveyor installations, material handling system challenges, engineering solutions, technical specifications, and ROI results.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/images/favicon.svg">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Custom Industrial Design System -->
+  <link rel="stylesheet" href="assets/css/industrial-theme.css">
+</head>
+<body class="bg-cad-grid">
+
+  <!-- TOP TELEMETRY BAR -->
+  <div class="telemetry-topbar">
+    <div class="container-fluid px-lg-5">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <div class="d-flex align-items-center gap-3">
+          <span><span class="status-pulse"></span> CASE ARCHIVE: <strong>480+ COMMISSIONED INSTALLATIONS</strong></span>
+          <span class="d-none d-md-inline text-muted">|</span>
+          <span class="d-none d-md-inline" id="telemetryClock">UTC: 06:48:12 | SYS_LATENCY: 1.2ms</span>
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <span class="text-muted d-none d-lg-inline">EMERGENCY FIELD DISPATCH:</span>
+          <a href="tel:+18005559473" class="text-primary font-mono fw-bold"><i data-lucide="phone-call" class="d-inline" style="width:13px;height:13px;"></i> +1 (800) 555-WIRE</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONVEYOR MOTION BORDER -->
+  <div class="conveyor-track"></div>
+
+  <!-- STRAIGHT & CLEAN INDUSTRIAL NAVBAR -->
+  <nav class="navbar navbar-industrial sticky-top">
+    <div class="container-fluid px-lg-5">
+      <div class="navbar-container-straight">
+        
+        <!-- LOGO -->
+        <a class="navbar-brand-logo" href="index.html">
+          <div class="brand-icon-box">
+            <i data-lucide="layers" style="width: 22px; height: 22px;"></i>
+          </div>
+          <div>
+            <span class="brand-title">VECTRO<span style="color:var(--signal-orange)">.</span>FLOW</span>
+            <span class="brand-subtitle">SYSTEMS INTEGRATOR // CEMA #402</span>
+          </div>
+        </a>
+
+        <!-- DESKTOP NAVIGATION CONTENT (Straight Row: Links | RTL | Theme | CTA) -->
+        <div class="desktop-nav-content d-none d-lg-flex align-items-center gap-4">
+          <ul class="nav-links-straight">
+            <li><a class="nav-link-industrial" href="index.html">01 Home</a></li>
+            <li><a class="nav-link-industrial" href="home-2.html">02 Control Hub</a></li>
+            <li><a class="nav-link-industrial" href="services.html">03 Services</a></li>
+            <li><a class="nav-link-industrial active" href="case-studies.html">04 Case Studies</a></li>
+            <li><a class="nav-link-industrial" href="industries.html">05 Industries</a></li>
+            <li><a class="nav-link-industrial" href="contact.html">06 Contact</a></li>
+          </ul>
+
+          <div class="nav-utility-controls">
+            <!-- RTL Toggle -->
+            <button class="utility-btn rtl-toggle-btn" title="Toggle RTL / LTR Direction" aria-label="Toggle text direction">
+              <span>RTL</span>
+            </button>
+            <!-- Theme Toggle -->
+            <button class="utility-btn theme-toggle-btn" title="Toggle Light / Dark Theme" aria-label="Toggle color theme">
+              <i data-lucide="sun" style="width:17px;height:17px;"></i>
+            </button>
+          </div>
+
+          <!-- CTA -->
+          <button class="btn-industrial btn-signal-orange" data-bs-toggle="modal" data-bs-target="#assessmentModal">
+            <i data-lucide="cpu"></i> SYSTEM ASSESSMENT
+          </button>
+        </div>
+
+        <!-- MOBILE / TABLET HAMBURGER BUTTON (Right-aligned) -->
+        <button class="navbar-toggler-straight d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenuOffcanvas" aria-controls="mobileMenuOffcanvas" aria-label="Open navigation menu">
+          <i data-lucide="menu" style="width: 22px; height: 22px;"></i>
+        </button>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE OFFCANVAS DRAWER -->
+  <div class="offcanvas offcanvas-end offcanvas-industrial" tabindex="-1" id="mobileMenuOffcanvas" aria-labelledby="mobileMenuLabel">
+    <div class="offcanvas-header">
+      <div class="d-flex align-items-center gap-2">
+        <div class="brand-icon-box" style="width:34px;height:34px;">
+          <i data-lucide="layers" style="width:18px;height:18px;"></i>
+        </div>
+        <span class="brand-title fs-6">VECTRO<span style="color:var(--signal-orange)">.</span>FLOW</span>
+      </div>
+      <button type="button" class="btn-close btn-close-tech" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="index.html">01 Home Flagship</a></li>
+        <li><a class="mobile-nav-link" href="home-2.html">02 Control Hub &amp; Sizing</a></li>
+        <li><a class="mobile-nav-link" href="services.html">03 Engineering Services</a></li>
+        <li><a class="mobile-nav-link active" href="case-studies.html">04 Case Studies</a></li>
+        <li><a class="mobile-nav-link" href="industries.html">05 Industries Served</a></li>
+        <li><a class="mobile-nav-link" href="contact.html">06 Contact &amp; RFQ</a></li>
+      </ul>
+
+      <div class="border-top border-secondary pt-4">
+        <div class="d-flex align-items-center justify-content-between mb-4">
+          <span class="font-mono text-muted small">PREFERENCES</span>
+          <div class="d-flex gap-2">
+            <button class="utility-btn rtl-toggle-btn" title="Toggle RTL">RTL</button>
+            <button class="utility-btn theme-toggle-btn" title="Toggle Theme"><i data-lucide="sun"></i></button>
+          </div>
+        </div>
+
+        <button class="btn-industrial btn-signal-orange w-100 py-3" data-bs-toggle="modal" data-bs-target="#assessmentModal" data-bs-dismiss="offcanvas">
+          <i data-lucide="cpu"></i> REQUEST ASSESSMENT
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CASE STUDIES HERO -->
+  <section class="py-5 py-lg-6 bg-blueprint-radial border-bottom border-secondary">
+    <div class="container-fluid px-lg-5 py-3">
+      <div class="row align-items-center justify-content-center g-5">
+        <div class="col-lg-10 col-xl-8 text-center">
+          <div class="section-tag mb-3 mx-auto">
+            <span class="status-pulse"></span> PROVEN FIELD PERFORMANCE
+          </div>
+          <h1 class="display-4 fw-black text-primary text-uppercase mb-3 mx-auto text-center" style="letter-spacing: -0.03em; max-width: 860px;">
+            Completed Installations <span style="color:var(--signal-orange)">&amp; Results.</span>
+          </h1>
+          <p class="lead text-muted mb-4 mx-auto text-center" style="max-width: 680px;">
+            Explore real-world material flow challenges, custom mechanical designs, PLC control architectures, and verifiable throughput enhancements delivered to Tier-1 industrial clients.
+          </p>
+          <div class="d-flex flex-wrap justify-content-center gap-2 mb-4 mx-auto">
+            <span class="badge-tech badge-tech-orange">VERIFIED 99.98% UPTIME</span>
+            <span class="badge-tech badge-tech-yellow">SUB-6 MONTH ROI</span>
+            <span class="badge-tech badge-tech-gray">ZERO-INCIDENT FAT/SAT</span>
+          </div>
+        </div>
+        <div class="col-lg-8 col-xl-7">
+          <div class="stat-box border border-secondary p-4 bg-darkest mx-auto text-center">
+            <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 text-center">
+              <span class="badge-tech badge-tech-green mx-auto mx-sm-0">AGGREGATE INSTALLATION METRICS</span>
+              <span class="font-mono text-muted small mx-auto mx-sm-0">CEMA AUDITED</span>
+            </div>
+            <div class="row g-3 text-center justify-content-center">
+              <div class="col-6">
+                <div class="fs-2 fw-bold text-primary text-center">480+</div>
+                <div class="text-muted font-mono small text-center">Total Kilometers Deployed</div>
+              </div>
+              <div class="col-6">
+                <div class="fs-2 fw-bold text-warning text-center">140M+</div>
+                <div class="text-muted font-mono small text-center">Daily Parcels Sorted</div>
+              </div>
+              <div class="col-6">
+                <div class="fs-2 fw-bold text-info text-center">99.98%</div>
+                <div class="text-muted font-mono small text-center">Average System Uptime</div>
+              </div>
+              <div class="col-6">
+                <div class="fs-2 fw-bold text-success text-center">5.1 mo</div>
+                <div class="text-muted font-mono small text-center">Average Payback Timeline</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILTERABLE CASE STUDIES GALLERY -->
+  <section class="py-5 py-lg-6 border-bottom border-secondary bg-darkest">
+    <div class="container-fluid px-lg-5">
+      
+      <!-- Filter Navigation Buttons -->
+      <div class="filter-btn-group">
+        <button class="filter-btn case-filter-btn active" data-filter="all">ALL INSTALLATIONS (06)</button>
+        <button class="filter-btn case-filter-btn" data-filter="ecommerce">E-COMMERCE &amp; LOGISTICS</button>
+        <button class="filter-btn case-filter-btn" data-filter="automotive">AUTOMOTIVE &amp; HEAVY</button>
+        <button class="filter-btn case-filter-btn" data-filter="food">FOOD &amp; SANITARY</button>
+        <button class="filter-btn case-filter-btn" data-filter="pharma">PHARMA &amp; CLEANROOM</button>
+        <button class="filter-btn case-filter-btn" data-filter="warehousing">WAREHOUSING &amp; 3PL</button>
+      </div>
+
+      <!-- Case Studies Grid -->
+      <div class="row g-4">
+        
+        <!-- Case 1: E-Commerce -->
+        <div class="col-lg-4 col-md-6 case-item" data-category="ecommerce">
+          <div class="case-card">
+            <div class="case-card-img-wrapper">
+              <img src="assets/images/ecommerce_fulfillment_1.jpg" alt="E-Commerce Sortation Loop Installation" class="case-card-img">
+              <span class="badge-tech badge-tech-orange position-absolute top-0 start-0 m-3">LOGISTICS &amp; E-COMMERCE</span>
+            </div>
+            <div class="case-card-body">
+              <div>
+                <span class="text-muted font-mono small mb-1 d-block">COMMISSIONED: Q4 2025 // DALLAS, TX</span>
+                <h4 class="text-primary mb-2">Mega-Hub Automated Parcel Sortation Loop</h4>
+                <p class="text-muted small">1.4 km high-speed dual cross-belt loop sorters handling peak holiday surge with sub-millisecond barcode tracking.</p>
+              </div>
+              <div>
+                <div class="case-metrics-badge-row">
+                  <div class="metric-pill">
+                    <div class="metric-pill-val">+310%</div>
+                    <div class="metric-pill-lbl">Throughput Peak</div>
+                  </div>
+                  <div class="metric-pill">
+                    <div class="metric-pill-val">0.002%</div>
+                    <div class="metric-pill-lbl">Misroute Rate</div>
+                  </div>
+                </div>
+                <button class="btn-industrial btn-signal-orange w-100 py-2" data-bs-toggle="modal" data-bs-target="#caseDetailModal" data-case-id="case-1">
+                  VIEW FULL ENGINEERING BREAKDOWN
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case 2: Automotive -->
+        <div class="col-lg-4 col-md-6 case-item" data-category="automotive">
+          <div class="case-card">
+            <div class="case-card-img-wrapper">
+              <img src="assets/images/automotive_assembly_1.jpg" alt="Automotive Chassis Assembly Line" class="case-card-img">
+              <span class="badge-tech badge-tech-yellow position-absolute top-0 start-0 m-3">AUTOMOTIVE</span>
+            </div>
+            <div class="case-card-body">
+              <div>
+                <span class="text-muted font-mono small mb-1 d-block">COMMISSIONED: Q2 2025 // DETROIT, MI</span>
+                <h4 class="text-primary mb-2">Heavy-Duty SUV Body Skid Conveyor Line</h4>
+                <p class="text-muted small">Custom CDLR chain roller line moving 1,800 kg SUV frames through paint ovens (+180°C) and robotic welding cells.</p>
+              </div>
+              <div>
+                <div class="case-metrics-badge-row">
+                  <div class="metric-pill">
+                    <div class="metric-pill-val">99.98%</div>
+                    <div class="metric-pill-lbl">Shift Uptime</div>
+                  </div>
+                  <div class="metric-pill">
+                    <div class="metric-pill-val">42 sec</div>
+                    <div class="metric-pill-lbl">Cycle Time</div>
+                  </div>
+                </div>
+                <button class="btn-industrial btn-cad-outline w-100 py-2" data-bs-toggle="modal" data-bs-target="#caseDetailModal" data-case-id="case-2">
+                  VIEW FULL ENGINEERING BREAKDOWN
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case 3: Food & Sanitary -->
+        <div class="col-lg-4 col-md-6 case-item" data-category="food">
+          <div class="case-card">
+            <div class="case-card-img-wrapper">
+              <img src="assets/images/food_grade_conveyor.jpg" alt="Sanitary Washdown Food Processing Conveyor" class="case-card-img">
+              <span class="badge-tech badge-tech-green position-absolute top-0 start-0 m-3">FOOD &amp; BEVERAGE</span>
+            </div>
+            <div class="case-card-body">
+              <div>
+                <span class="text-muted font-mono small mb-1 d-block">COMMISSIONED: Q3 2025 // CHICAGO, IL</span>
+                <h4 class="text-primary mb-2">Sanitary Washdown SS316 Food Conveyor</h4>
+                <p class="text-muted small">USDA/FDA compliant stainless steel modular belting with IP69K drum motors and tool-less sanitation belt lift.</p>
+              </div>
+              <div>
+                <div class="case-metrics-badge-row">
+                  <div class="metric-pill">
+                    <div class="metric-pill-val">-80%</div>
+                    <div class="metric-pill-lbl">Teardown Time</div>
+                  </div>
+                  <div class="metric-pill">
+                    <div class="metric-pill-val">IP69K</div>
+                    <div class="metric-pill-lbl">Washdown Spec</div>
+                  </div>
+                </div>
+                <button class="btn-industrial btn-cad-outline w-100 py-2" data-bs-toggle="modal" data-bs-target="#caseDetailModal" data-case-id="case-3">
+                  VIEW FULL ENGINEERING BREAKDOWN
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case 4: Pharma & Cleanroom -->
+        <div class="col-lg-4 col-md-6 case-item" data-category="pharma">
+          <div class="case-card">
+            <div class="case-card-img-wrapper">
+              <img src="assets/images/pharma_cleanroom_1.jpg" alt="Pharmaceutical Cleanroom Vial Transport" class="case-card-img">
+              <span class="badge-tech badge-tech-orange position-absolute top-0 start-0 m-3">PHARMACEUTICAL</span>
+            </div>
+            <div class="case-card-body">
+              <div>
+                <span class="text-muted font-mono small mb-1 d-block">COMMISSIONED: Q1 2026 // BOSTON, MA</span>
+                <h4 class="text-primary mb-2">ISO Class 5 Cleanroom Vial Line</h4>
+                <p class="text-muted small">Zero-particulate timing belt conveying for fragile vaccine vials with 100% optical inspection and 21 CFR Part 11 audit logging.</p>
+              </div>
+              <div>
+                <div class="case-metrics-badge-row">
+                  <div class="metric-pill">
+                    <div class="metric-pill-val">36K/hr</div>
+                    <div class="metric-pill-lbl">Vial Inspection</div>
+                  </div>
+                  <div class="metric-pill">
+                    <div class="metric-pill-val">0.0%</div>
+                    <div class="metric-pill-lbl">Tipping Loss</div>
+                  </div>
+                </div>
+                <button class="btn-industrial btn-cad-outline w-100 py-2" data-bs-toggle="modal" data-bs-target="#caseDetailModal" data-case-id="case-4">
+                  VIEW FULL ENGINEERING BREAKDOWN
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case 5: Warehousing & 3PL -->
+        <div class="col-lg-4 col-md-6 case-item" data-category="warehousing">
+          <div class="case-card">
+            <div class="case-card-img-wrapper">
+              <img src="assets/images/pallet_handling_1.jpg" alt="3PL High-Bay Pallet Infeed System" class="case-card-img">
+              <span class="badge-tech badge-tech-yellow position-absolute top-0 start-0 m-3">WAREHOUSING &amp; 3PL</span>
+            </div>
+            <div class="case-card-body">
+              <div>
+                <span class="text-muted font-mono small mb-1 d-block">COMMISSIONED: Q4 2025 // ATLANTA, GA</span>
+                <h4 class="text-primary mb-2">High-Bay AS/RS Pallet Infeed &amp; Turntables</h4>
+                <p class="text-muted small">Triple-strand heavy chain conveyor grid with 90° bidirectional turntables feeding 12 automated crane aisles.</p>
+              </div>
+              <div>
+                <div class="case-metrics-badge-row">
+                  <div class="metric-pill">
+                    <div class="metric-pill-val">120/hr</div>
+                    <div class="metric-pill-lbl">Pallets Infeed</div>
+                  </div>
+                  <div class="metric-pill">
+                    <div class="metric-pill-val">2,200 kg</div>
+                    <div class="metric-pill-lbl">Max Payload</div>
+                  </div>
+                </div>
+                <button class="btn-industrial btn-cad-outline w-100 py-2" data-bs-toggle="modal" data-bs-target="#caseDetailModal" data-case-id="case-1">
+                  VIEW FULL ENGINEERING BREAKDOWN
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case 6: High-Speed Beverage / Packaging -->
+        <div class="col-lg-4 col-md-6 case-item" data-category="food">
+          <div class="case-card">
+            <div class="case-card-img-wrapper">
+              <img src="assets/images/diverter_sorter_1.jpg" alt="High-Speed Bottling Packaging Diverter" class="case-card-img">
+              <span class="badge-tech badge-tech-green position-absolute top-0 start-0 m-3">BEVERAGE PACKAGING</span>
+            </div>
+            <div class="case-card-body">
+              <div>
+                <span class="text-muted font-mono small mb-1 d-block">COMMISSIONED: Q1 2026 // MILWAUKEE, WI</span>
+                <h4 class="text-primary mb-2">Continuous Flow Beverage Packaging Line</h4>
+                <p class="text-muted small">Dynamic accumulation table with low-backpressure thermoplastic chains buffering 1,200 cans per minute into shrink wrappers.</p>
+              </div>
+              <div>
+                <div class="case-metrics-badge-row">
+                  <div class="metric-pill">
+                    <div class="metric-pill-val">1,200 cpm</div>
+                    <div class="metric-pill-lbl">Can Velocity</div>
+                  </div>
+                  <div class="metric-pill">
+                    <div class="metric-pill-val">0 Jams</div>
+                    <div class="metric-pill-lbl">Accumulation</div>
+                  </div>
+                </div>
+                <button class="btn-industrial btn-cad-outline w-100 py-2" data-bs-toggle="modal" data-bs-target="#caseDetailModal" data-case-id="case-3">
+                  VIEW FULL ENGINEERING BREAKDOWN
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CLEAN & STRAIGHT 4-COLUMN FOOTER WITH SOCIAL ICONS -->
+  <footer class="footer-industrial">
+    <div class="container-fluid px-lg-5">
+      <div class="row g-4 mb-5">
+        
+        <!-- Column 1: Logo + Short Description -->
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <div class="brand-icon-box" style="width:36px;height:36px;">
+              <i data-lucide="layers" style="width:20px;height:20px;"></i>
+            </div>
+            <span class="brand-title fs-5">VECTRO<span style="color:var(--signal-orange)">.</span>FLOW</span>
+          </div>
+          <p class="text-muted small mb-4">
+            Custom conveyor engineering, high-speed sortation, robotics integration, and SCADA automation with verified field case history.
+          </p>
+          
+          <!-- Prominent Social Icons -->
+          <div class="social-icon-btn-group mb-4">
+            <a href="https://facebook.com" class="social-icon-btn" aria-label="Facebook" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="https://instagram.com" class="social-icon-btn" aria-label="Instagram" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+            </a>
+            <a href="https://linkedin.com" class="social-icon-btn" aria-label="LinkedIn" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="https://twitter.com" class="social-icon-btn" aria-label="X (Twitter)" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+            </a>
+            <a href="https://youtube.com" class="social-icon-btn" aria-label="YouTube" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"></path><polygon points="10 15 15 12 10 9 10 15" fill="currentColor"></polygon></svg>
+            </a>
+          </div>
+
+          <div class="d-flex flex-wrap gap-2">
+            <span class="badge-tech badge-tech-gray">CEMA #402</span>
+            <span class="badge-tech badge-tech-gray">UL 508A</span>
+            <span class="badge-tech badge-tech-gray">ISO 9001:2015</span>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="col-6 col-lg-2">
+          <h6 class="footer-heading">Navigation</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">01 Home Flagship</a></li>
+            <li><a href="home-2.html">02 Control Hub</a></li>
+            <li><a href="services.html">03 Engineering Services</a></li>
+            <li><a href="case-studies.html">04 Case Studies</a></li>
+            <li><a href="industries.html">05 Industries Served</a></li>
+            <li><a href="contact.html">06 Contact &amp; RFQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Case Categories -->
+        <div class="col-6 col-lg-3">
+          <h6 class="footer-heading">Case Categories</h6>
+          <ul class="footer-links">
+            <li><a href="case-studies.html">E-Commerce Sortation Loops</a></li>
+            <li><a href="case-studies.html">Automotive Chassis CDLR Lines</a></li>
+            <li><a href="case-studies.html">USDA Food Washdown SS316</a></li>
+            <li><a href="case-studies.html">Cleanroom Vial Transport</a></li>
+            <li><a href="case-studies.html">High-Bay AS/RS Pallet Infeed</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Contact & Business Hours -->
+        <div class="col-lg-3">
+          <h6 class="footer-heading">Integration Centers</h6>
+          <p class="text-muted small mb-2"><i data-lucide="map-pin" class="d-inline text-warning" style="width:14px;height:14px;"></i> 4800 Industrial Pkwy, Detroit, MI 48202</p>
+          <p class="text-muted small mb-2"><i data-lucide="phone" class="d-inline text-warning" style="width:14px;height:14px;"></i> +1 (800) 555-WIRE</p>
+          <p class="text-muted small mb-2"><i data-lucide="mail" class="d-inline text-warning" style="width:14px;height:14px;"></i> systems@vectro-flow.com</p>
+          <p class="text-muted small mb-3"><i data-lucide="clock" class="d-inline text-warning" style="width:14px;height:14px;"></i> Hours: Mon-Fri 07:00 - 19:00 EST (24/7 Emergency Dispatch)</p>
+        </div>
+
+      </div>
+
+      <div class="border-top border-secondary pt-4 d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <span class="text-muted small font-mono">&copy; 2026 Vectro Conveyor &amp; Material Handling Systems Integrator. All rights reserved.</span>
+        <div class="d-flex gap-3 text-muted small font-mono">
+          <a href="#" class="text-muted">Privacy Policy</a>
+          <span>|</span>
+          <a href="#" class="text-muted">Terms of Service</a>
+          <span>|</span>
+          <a href="#" class="text-muted">CEMA Compliance</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING QUICK ASSESSMENT TRIGGER -->
+  <button class="btn-industrial btn-signal-orange floating-assessment-trigger rounded-circle p-3 d-none d-md-flex align-items-center justify-content-center" style="width:56px;height:56px;" data-bs-toggle="modal" data-bs-target="#assessmentModal" title="System Assessment Console">
+    <i data-lucide="sliders" style="width:24px;height:24px;"></i>
+  </button>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button class="btn-back-to-top" aria-label="Back to Top">
+    <i data-lucide="chevron-up"></i>
+  </button>
+
+  <!-- CASE STUDY DETAIL MODAL -->
+  <div class="modal fade" id="caseDetailModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content modal-content-industrial">
+        <div class="modal-header modal-header-industrial">
+          <div>
+            <span class="text-warning font-mono small" id="modalCaseIndustry">// INDUSTRY CATEGORY</span>
+            <h5 class="modal-title font-heading text-primary mt-1" id="modalCaseTitle">Case Study Title</h5>
+          </div>
+          <button type="button" class="btn-close btn-close-tech" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="mb-4">
+            <h6 class="font-mono text-warning small text-uppercase">01 // The Engineering Challenge:</h6>
+            <p class="text-muted" id="modalCaseChallenge">Challenge description...</p>
+          </div>
+          <div class="mb-4">
+            <h6 class="font-mono text-warning small text-uppercase">02 // Integrated System Solution:</h6>
+            <p class="text-muted" id="modalCaseSolution">Solution details...</p>
+          </div>
+          <div class="mb-4">
+            <h6 class="font-mono text-success small text-uppercase">03 // Measurable Results &amp; ROI:</h6>
+            <div class="p-3 bg-surface border border-secondary rounded text-primary" id="modalCaseResults">Results...</div>
+          </div>
+          <div class="mb-2">
+            <h6 class="font-mono text-warning small text-uppercase">04 // Hardware &amp; Control Specifications:</h6>
+            <div class="row g-2" id="modalCaseSpecs"></div>
+          </div>
+        </div>
+        <div class="modal-footer modal-footer-industrial">
+          <button type="button" class="btn-industrial btn-cad-outline" data-bs-dismiss="modal">Close</button>
+          <a href="contact.html" class="btn-industrial btn-signal-orange">Request Similar Architecture</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GLOBAL SYSTEM ASSESSMENT MODAL -->
+  <div class="modal fade" id="assessmentModal" tabindex="-1" aria-labelledby="assessmentModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content modal-content-industrial">
+        <div class="modal-header modal-header-industrial">
+          <div class="d-flex align-items-center gap-2">
+            <i data-lucide="sliders" class="text-warning"></i>
+            <h5 class="modal-title font-heading text-primary" id="assessmentModalLabel">System Assessment &amp; Sizing Console</h5>
+          </div>
+          <button type="button" class="btn-close btn-close-tech" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <!-- CENTERED CLICKABLE BRAND LOGO -->
+          <div class="text-center mb-4 pb-3 border-bottom border-secondary">
+            <a href="index.html" class="d-inline-flex flex-column align-items-center text-decoration-none" title="Return to Home">
+              <div class="brand-icon-box mb-2" style="width:46px;height:46px;">
+                <i data-lucide="layers" style="width:24px;height:24px;"></i>
+              </div>
+              <span class="brand-title fs-5">VECTRO<span style="color:var(--signal-orange)">.</span>FLOW</span>
+              <span class="brand-subtitle font-mono mt-1">SYSTEMS INTEGRATOR // CLIENT &amp; SIZING PORTAL</span>
+            </a>
+          </div>
+
+          <form class="assessment-ajax-form">
+            <div class="row g-3 mb-3">
+              <div class="col-md-6">
+                <label class="form-label-tech">Required System Type</label>
+                <select class="form-select form-select-tech" required>
+                  <option value="" disabled selected>Select Material Handling System</option>
+                  <option value="belt">Modular Belt &amp; MDR Roller Conveyor</option>
+                  <option value="sorter">High-Speed Loop / Cross-Belt Sorter</option>
+                  <option value="pallet">Heavy-Duty Pallet Handling (CDLR)</option>
+                  <option value="robotics">Robotic Palletizing &amp; AMR Integration</option>
+                  <option value="overhead">Overhead Monorail / Power &amp; Free</option>
+                  <option value="turnkey">Full Turnkey Facility Retrofit</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label-tech">Target Throughput Capacity</label>
+                <input type="text" class="form-control form-control-tech" placeholder="e.g. 4,500 Units / Hour or 120 Pallets / Hr" required>
+              </div>
+            </div>
+
+            <div class="row g-3 mb-3">
+              <div class="col-md-4">
+                <label class="form-label-tech">Payload Weight (Max)</label>
+                <input type="text" class="form-control form-control-tech" placeholder="e.g. 25 kg / carton">
+              </div>
+              <div class="col-md-4">
+                <label class="form-label-tech">Approx. Line Length</label>
+                <input type="text" class="form-control form-control-tech" placeholder="e.g. 150 meters">
+              </div>
+              <div class="col-md-4">
+                <label class="form-label-tech">Environment Rating</label>
+                <select class="form-select form-select-tech">
+                  <option>Ambient Industrial (Indoor)</option>
+                  <option>Cold Storage (-25°C)</option>
+                  <option>Washdown Food Grade (SS316)</option>
+                  <option>Cleanroom (ISO Class 5)</option>
+                  <option>Explosion-Proof (ATEX / C1D1)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row g-3 mb-3">
+              <div class="col-md-6">
+                <label class="form-label-tech">Company Name</label>
+                <input type="text" class="form-control form-control-tech" placeholder="e.g. Global Logistics Corp" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label-tech">Work Email Address</label>
+                <input type="email" class="form-control form-control-tech" placeholder="engineer@company.com" required>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <label class="form-label-tech">Facility Details &amp; Operational Goals</label>
+              <textarea class="form-control form-control-tech" rows="3" placeholder="Describe package dimensions, existing bottlenecks, PLC preferences (Siemens/Rockwell), and target commissioning date..."></textarea>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center pt-2 border-top border-secondary">
+              <span class="text-muted font-mono small"><i data-lucide="shield-check" class="d-inline text-success"></i> NDA Protected &amp; CEMA Standards</span>
+              <button type="submit" class="btn-industrial btn-signal-orange">
+                <i data-lucide="send"></i> TRANSMIT ASSESSMENT DATA
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Main Script -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

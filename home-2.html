@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-bs-theme="dark" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Control Hub & Sizing Intelligence | Vectro Conveyor Integrator</title>
+  <meta name="description" content="Editorial engineering intelligence, SCADA automation metrics, interactive conveyor sizing calculators, and comparative material flow analysis.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/images/favicon.svg">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Custom Industrial Design System -->
+  <link rel="stylesheet" href="assets/css/industrial-theme.css">
+</head>
+<body class="bg-cad-grid">
+
+  <!-- TOP TELEMETRY BAR -->
+  <div class="telemetry-topbar">
+    <div class="container-fluid px-lg-5">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <div class="d-flex align-items-center gap-3">
+          <span><span class="status-pulse"></span> SCADA MASTER CONSOLE: <strong>ONLINE [NODE-US-EAST-01]</strong></span>
+          <span class="d-none d-md-inline text-muted">|</span>
+          <span class="d-none d-md-inline" id="telemetryClock">UTC: 06:48:12 | SYS_LATENCY: 1.2ms</span>
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <span class="text-muted d-none d-lg-inline">EMERGENCY FIELD DISPATCH:</span>
+          <a href="tel:+18005559473" class="text-primary font-mono fw-bold"><i data-lucide="phone-call" class="d-inline" style="width:13px;height:13px;"></i> +1 (800) 555-WIRE</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONVEYOR MOTION BORDER -->
+  <div class="conveyor-track-yellow"></div>
+
+  <!-- STRAIGHT & CLEAN INDUSTRIAL NAVBAR -->
+  <nav class="navbar navbar-industrial sticky-top">
+    <div class="container-fluid px-lg-5">
+      <div class="navbar-container-straight">
+        
+        <!-- LOGO -->
+        <a class="navbar-brand-logo" href="index.html">
+          <div class="brand-icon-box" style="background: linear-gradient(135deg, var(--industrial-yellow), #9e791d);">
+            <i data-lucide="activity" style="width: 22px; height: 22px;"></i>
+          </div>
+          <div>
+            <span class="brand-title">VECTRO<span style="color:var(--industrial-yellow)">.</span>CONTROL</span>
+            <span class="brand-subtitle">AUTOMATION &amp; SCADA INTELLIGENCE</span>
+          </div>
+        </a>
+
+        <!-- DESKTOP NAVIGATION CONTENT (Straight Row: Links | RTL | Theme | CTA) -->
+        <div class="desktop-nav-content d-none d-lg-flex align-items-center gap-4">
+          <ul class="nav-links-straight">
+            <li><a class="nav-link-industrial" href="index.html">01 Home</a></li>
+            <li><a class="nav-link-industrial active" href="home-2.html">02 Control Hub</a></li>
+            <li><a class="nav-link-industrial" href="services.html">03 Services</a></li>
+            <li><a class="nav-link-industrial" href="case-studies.html">04 Case Studies</a></li>
+            <li><a class="nav-link-industrial" href="industries.html">05 Industries</a></li>
+            <li><a class="nav-link-industrial" href="contact.html">06 Contact</a></li>
+          </ul>
+
+          <div class="nav-utility-controls">
+            <!-- RTL Toggle -->
+            <button class="utility-btn rtl-toggle-btn" title="Toggle RTL / LTR Direction" aria-label="Toggle text direction">
+              <span>RTL</span>
+            </button>
+            <!-- Theme Toggle -->
+            <button class="utility-btn theme-toggle-btn" title="Toggle Light / Dark Theme" aria-label="Toggle color theme">
+              <i data-lucide="sun" style="width:17px;height:17px;"></i>
+            </button>
+          </div>
+
+          <!-- CTA -->
+          <button class="btn-industrial btn-industrial-yellow" data-bs-toggle="modal" data-bs-target="#assessmentModal">
+            <i data-lucide="calculator"></i> SIZING CALCULATOR
+          </button>
+        </div>
+
+        <!-- MOBILE / TABLET HAMBURGER BUTTON (Right-aligned) -->
+        <button class="navbar-toggler-straight d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenuOffcanvas" aria-controls="mobileMenuOffcanvas" aria-label="Open navigation menu">
+          <i data-lucide="menu" style="width: 22px; height: 22px;"></i>
+        </button>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE OFFCANVAS DRAWER -->
+  <div class="offcanvas offcanvas-end offcanvas-industrial" tabindex="-1" id="mobileMenuOffcanvas" aria-labelledby="mobileMenuLabel">
+    <div class="offcanvas-header">
+      <div class="d-flex align-items-center gap-2">
+        <div class="brand-icon-box" style="width:34px;height:34px;background:linear-gradient(135deg,var(--industrial-yellow),#9e791d);">
+          <i data-lucide="activity" style="width:18px;height:18px;"></i>
+        </div>
+        <span class="brand-title fs-6">VECTRO<span style="color:var(--industrial-yellow)">.</span>CONTROL</span>
+      </div>
+      <button type="button" class="btn-close btn-close-tech" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="index.html">01 Home Flagship</a></li>
+        <li><a class="mobile-nav-link active" href="home-2.html">02 Control Hub &amp; Sizing</a></li>
+        <li><a class="mobile-nav-link" href="services.html">03 Engineering Services</a></li>
+        <li><a class="mobile-nav-link" href="case-studies.html">04 Case Studies</a></li>
+        <li><a class="mobile-nav-link" href="industries.html">05 Industries Served</a></li>
+        <li><a class="mobile-nav-link" href="contact.html">06 Contact &amp; RFQ</a></li>
+      </ul>
+
+      <div class="border-top border-secondary pt-4">
+        <div class="d-flex align-items-center justify-content-between mb-4">
+          <span class="font-mono text-muted small">PREFERENCES</span>
+          <div class="d-flex gap-2">
+            <button class="utility-btn rtl-toggle-btn" title="Toggle RTL">RTL</button>
+            <button class="utility-btn theme-toggle-btn" title="Toggle Theme"><i data-lucide="sun"></i></button>
+          </div>
+        </div>
+
+        <button class="btn-industrial btn-industrial-yellow w-100 py-3" data-bs-toggle="modal" data-bs-target="#assessmentModal" data-bs-dismiss="offcanvas">
+          <i data-lucide="calculator"></i> START SIZING TOOL
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 1: EDITORIAL SPLIT HERO WITH FLOATING HUD (Home 2 Specific) -->
+  <section class="hero-home2-container bg-blueprint-radial py-5">
+    <div class="container-fluid px-lg-5">
+      <div class="row align-items-center justify-content-center g-5">
+        <div class="col-lg-10 col-xl-8 text-center">
+          <div class="section-tag mb-3 mx-auto">
+            <span class="status-pulse"></span> SCADA &amp; DATA-DRIVEN MATERIAL HANDLING
+          </div>
+          
+          <h1 class="display-4 fw-black text-primary text-uppercase mb-3 mx-auto text-center" style="letter-spacing: -0.03em; line-height: 1.08; max-width: 860px;">
+            Intelligent Material Flow <span style="color:var(--industrial-yellow)">&amp; Control Automation.</span>
+          </h1>
+          
+          <p class="lead text-muted mb-4 mx-auto text-center" style="max-width: 680px;">
+            Eliminate operational choke points with centralized PLC/SCADA supervisory control, modular 24V brushless drive intelligence, and sub-millisecond sortation synchronization.
+          </p>
+
+          <div class="d-flex flex-wrap align-items-center justify-content-center gap-3 mb-4 mx-auto">
+            <a href="#sizingTool" class="btn-industrial btn-industrial-yellow">
+              <i data-lucide="calculator"></i> CONVEYOR SIZING CALCULATOR
+            </a>
+            <a href="#efficiencyBenchmark" class="btn-industrial btn-cad-outline">
+              <i data-lucide="bar-chart-2"></i> SYSTEM BENCHMARK
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-8 col-xl-7">
+          <div class="home2-floating-hud-panel mx-auto text-center" style="max-width: 600px;">
+            <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 text-center">
+              <span class="badge-tech badge-tech-yellow font-mono mx-auto mx-sm-0">SCADA DISPATCH NODE #01</span>
+              <span class="text-success font-mono small mx-auto mx-sm-0"><span class="status-pulse"></span> PROFINET IRT ACTIVE</span>
+            </div>
+            
+            <h5 class="text-primary font-heading mb-3 text-center">Live Line Supervisory Telemetry</h5>
+            
+            <div class="row g-2 mb-3 justify-content-center">
+              <div class="col-6">
+                <div class="p-2 bg-surface border border-secondary rounded text-center">
+                  <small class="text-muted font-mono d-block text-center">ACTIVE DRIVES</small>
+                  <strong class="text-primary fs-5 text-center">128 / 128 OK</strong>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-2 bg-surface border border-secondary rounded text-center">
+                  <small class="text-muted font-mono d-block text-center">PEAK CURRENT</small>
+                  <strong class="text-warning fs-5 text-center">14.2 Amps</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-2 bg-surface border border-secondary rounded mb-3">
+              <div class="d-flex justify-content-between font-mono small text-muted">
+                <span>ZPA ZONE EFFICIENCY:</span>
+                <span class="text-success fw-bold">99.98%</span>
+              </div>
+              <div class="comparison-stat-bar my-1">
+                <div class="stat-fill-after" style="width: 98%;"></div>
+              </div>
+            </div>
+
+            <button class="btn-industrial btn-cad-outline w-100 py-2 justify-content-center text-center" data-bs-toggle="modal" data-bs-target="#assessmentModal">
+              <i data-lucide="sliders"></i> OPEN SYSTEM SIZING CONSOLE
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: QUICK INSIGHT / KEY FACTS STRIP (Home 2 Specific Horizontal Data) -->
+  <section class="home2-data-strip">
+    <div class="container-fluid px-lg-5">
+      <div class="row g-3 text-center justify-content-center align-items-center">
+        <div class="col-6 col-md-3 home2-data-item text-center">
+          <div class="font-mono text-muted small text-center">01 // ENERGY REDUCTION</div>
+          <div class="fs-2 fw-bold text-primary mt-1 text-center">-68% <span class="fs-6 text-warning">vs AC</span></div>
+          <p class="text-muted small mb-0 text-center">Auto-sleep 24V DC MDR</p>
+        </div>
+        <div class="col-6 col-md-3 home2-data-item text-center">
+          <div class="font-mono text-muted small text-center">02 // SORTATION PEAK</div>
+          <div class="fs-2 fw-bold text-primary mt-1 text-center">38,000 <span class="fs-6 text-warning">PPH</span></div>
+          <p class="text-muted small mb-0 text-center">Cross-belt loop rate</p>
+        </div>
+        <div class="col-6 col-md-3 home2-data-item text-center">
+          <div class="font-mono text-muted small text-center">03 // FIELD UPTIME</div>
+          <div class="fs-2 fw-bold text-success mt-1 text-center">99.98%</div>
+          <p class="text-muted small mb-0 text-center">Across 3-shift facilities</p>
+        </div>
+        <div class="col-6 col-md-3 home2-data-item text-center">
+          <div class="font-mono text-muted small text-center">04 // PAYBACK TIMELINE</div>
+          <div class="fs-2 fw-bold text-primary mt-1 text-center">4.8 <span class="fs-6 text-warning">Months</span></div>
+          <p class="text-muted small mb-0 text-center">Average ROI amortization</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: NUMBERED INTERACTIVE SERVICE ROWS (Home 2 Specific Layout) -->
+  <section class="py-5 py-lg-6 border-bottom border-secondary bg-darkest">
+    <div class="container-fluid px-lg-5">
+      <div class="section-header-center mb-5">
+        <div class="section-tag mx-auto">ENGINEERING TAXONOMY</div>
+        <h2 class="section-title">Modular Material Handling Solutions</h2>
+        <p class="text-muted mb-3">Click any subsystem to inspect technical parameters and control interfaces.</p>
+        <a href="services.html" class="btn-industrial btn-cad-outline mx-auto d-inline-flex">
+          VIEW ALL 6 SERVICE MODULES <i data-lucide="arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="border border-secondary rounded overflow-hidden">
+        <!-- Row 01 -->
+        <div class="home2-service-row" onclick="window.location.href='services.html#conveyor-design'">
+          <div class="d-flex align-items-center gap-3">
+            <span class="home2-service-num">01</span>
+            <div>
+              <h5 class="text-primary mb-1">Zero Pressure Accumulation (ZPA) MDR Systems</h5>
+              <p class="text-muted small mb-0">Decentralized 24V brushless rollers with intelligent peer-to-peer collision avoidance logic.</p>
+            </div>
+          </div>
+          <div class="d-none d-md-flex align-items-center gap-3 font-mono small text-muted">
+            <span>VELOCITY: 3.2 m/s</span>
+            <i data-lucide="arrow-right" class="text-warning"></i>
+          </div>
+        </div>
+
+        <!-- Row 02 -->
+        <div class="home2-service-row" onclick="window.location.href='services.html#conveyor-design'">
+          <div class="d-flex align-items-center gap-3">
+            <span class="home2-service-num">02</span>
+            <div>
+              <h5 class="text-primary mb-1">High-Speed Loop Sorters &amp; Cross-Belt Diverters</h5>
+              <p class="text-muted small mb-0">Bi-directional 30°/45°/90° divert spurs capable of routing variable parcels at 38,000 PPH.</p>
+            </div>
+          </div>
+          <div class="d-none d-md-flex align-items-center gap-3 font-mono small text-muted">
+            <span>ACCURACY: 99.98%</span>
+            <i data-lucide="arrow-right" class="text-warning"></i>
+          </div>
+        </div>
+
+        <!-- Row 03 -->
+        <div class="home2-service-row" onclick="window.location.href='services.html#system-integration'">
+          <div class="d-flex align-items-center gap-3">
+            <span class="home2-service-num">03</span>
+            <div>
+              <h5 class="text-primary mb-1">Heavy-Duty CDLR Pallet Handling &amp; Turntables</h5>
+              <p class="text-muted small mb-0">7-gauge structural steel chain-driven live roller beds built for harsh 3,000 kg automotive pallet transfers.</p>
+            </div>
+          </div>
+          <div class="d-none d-md-flex align-items-center gap-3 font-mono small text-muted">
+            <span>PAYLOAD: 3000 kg</span>
+            <i data-lucide="arrow-right" class="text-warning"></i>
+          </div>
+        </div>
+
+        <!-- Row 04 -->
+        <div class="home2-service-row" onclick="window.location.href='services.html#system-integration'">
+          <div class="d-flex align-items-center gap-3">
+            <span class="home2-service-num">04</span>
+            <div>
+              <h5 class="text-primary mb-1">Turnkey UL 508A PLC / SCADA Control Architecture</h5>
+              <p class="text-muted small mb-0">Siemens S7-1500 and Rockwell GuardLogix panels with bidirectional WMS / MES API telemetry.</p>
+            </div>
+          </div>
+          <div class="d-none d-md-flex align-items-center gap-3 font-mono small text-muted">
+            <span>SAFETY: SIL 3 / PLe</span>
+            <i data-lucide="arrow-right" class="text-warning"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: FEATURED ENGINEERING STORY (Home 2 Specific Split Editorial) -->
+  <section class="py-5 py-lg-6 border-bottom border-secondary bg-surface">
+    <div class="container-fluid px-lg-5">
+      <div class="row align-items-center justify-content-center g-5">
+        <div class="col-lg-6">
+          <div class="cad-frame p-2 rounded shadow-lg">
+            <div class="split-section-img-wrap">
+              <img src="assets/images/control_room_plc_1.jpg" alt="Master Automation Control Console">
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 text-center">
+          <span class="badge-tech badge-tech-yellow mb-2 mx-auto">FEATURED ENGINEERING REPORT</span>
+          <h2 class="section-title text-center">Eliminating Conveyor Micro-Stoppages with Predictive SCADA</h2>
+          <p class="lead text-muted mb-4 mx-auto text-center" style="max-width: 580px;">
+            How decentralized 24V brushless motorized drive rollers (MDR) and real-time current telemetry reduce energy consumption while tripling sorting throughput.
+          </p>
+          <div class="p-3 bg-card border border-secondary rounded mb-4 text-center mx-auto" style="max-width: 540px;">
+            <div class="font-mono text-warning small mb-1">// SYSTEM ARCHITECTURE HIGHLIGHT:</div>
+            <p class="text-muted small mb-0">
+              Unlike continuous AC line shafts, Vectro MDR rollers activate only when optical sensors detect incoming parcels, drastically eliminating idle motor wear and achieving -68% energy reductions.
+            </p>
+          </div>
+          <div class="text-center">
+            <a href="case-studies.html" class="btn-industrial btn-industrial-yellow">
+              <i data-lucide="folder-check"></i> READ FULL FIELD CASE STUDY
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: INTERACTIVE SIZING & MOTOR ESTIMATOR -->
+  <section id="sizingTool" class="py-5 py-lg-6 border-bottom border-secondary bg-cad-subgrid">
+    <div class="container-fluid px-lg-5">
+      <div class="section-header-center mb-5">
+        <div class="section-tag mx-auto">DYNAMIC SIZING ENGINE // REAL-TIME CALCULATION</div>
+        <h2 class="section-title">Interactive Conveyor Sizing &amp; Motor Power Estimator</h2>
+        <p class="text-muted mb-3">Input your product payload envelope and required hourly throughput. Our calculation engine determines recommended belt widths, motor kW ratings, and conveyor architecture.</p>
+        <span class="badge-tech badge-tech-orange font-mono mx-auto">STANDARDS: CEMA 7TH ED.</span>
+      </div>
+
+      <div class="row g-4 align-items-stretch justify-content-center">
+        <div class="col-lg-6">
+          <div class="cad-frame p-4 h-100 rounded">
+            <h4 class="text-primary font-heading mb-4 text-center d-flex align-items-center justify-content-center gap-2">
+              <i data-lucide="sliders" class="text-warning"></i> 01 // Product Envelope &amp; Rate
+            </h4>
+            
+            <form id="conveyorCalcForm">
+              <div class="row g-3 mb-3">
+                <div class="col-sm-6">
+                  <label class="form-label-tech text-center">Product Width (mm)</label>
+                  <input type="number" class="form-control form-control-tech text-center" id="calcPkgWidth" value="400" min="50" max="2000" step="10">
+                  <span class="text-muted font-mono small d-block text-center">Carton / tote cross-section</span>
+                </div>
+                <div class="col-sm-6">
+                  <label class="form-label-tech text-center">Product Length (mm)</label>
+                  <input type="number" class="form-control form-control-tech text-center" id="calcPkgLength" value="500" min="50" max="3000" step="10">
+                  <span class="text-muted font-mono small d-block text-center">Travel direction dimension</span>
+                </div>
+              </div>
+
+              <div class="row g-3 mb-4">
+                <div class="col-sm-6">
+                  <label class="form-label-tech text-center">Unit Weight (kg)</label>
+                  <input type="number" class="form-control form-control-tech text-center" id="calcPkgWeight" value="18" min="0.1" max="2500" step="1">
+                  <span class="text-muted font-mono small d-block text-center">Single carton / payload mass</span>
+                </div>
+                <div class="col-sm-6">
+                  <label class="form-label-tech text-center">Target Throughput (Units/Hr)</label>
+                  <input type="number" class="form-control form-control-tech text-center" id="calcTargetRate" value="3200" min="100" max="40000" step="100">
+                  <span class="text-muted font-mono small d-block text-center">Continuous line requirement</span>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="cad-frame p-4 h-100 rounded text-center" style="border-left: 4px solid var(--industrial-yellow);">
+            <div class="d-flex flex-wrap justify-content-between align-items-center mb-3">
+              <h4 class="text-primary font-heading mb-0 mx-auto mx-sm-0 d-flex align-items-center gap-2">
+                <i data-lucide="check-circle-2" class="text-success"></i> 02 // Recommended Specifications
+              </h4>
+              <span class="badge-tech badge-tech-green mx-auto mx-sm-0">OPTIMAL SIZING</span>
+            </div>
+
+            <div class="row g-3 my-2 justify-content-center">
+              <div class="col-6">
+                <div class="stat-box">
+                  <div class="font-mono text-muted small">RECOMMENDED BELT WIDTH</div>
+                  <div class="fs-2 fw-bold text-primary mt-1" id="recBeltWidth">500 mm</div>
+                  <span class="text-muted font-mono small">+100mm margin</span>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-box">
+                  <div class="font-mono text-muted small">REQUIRED LINE VELOCITY</div>
+                  <div class="fs-2 fw-bold text-warning mt-1" id="recLineSpeed">0.58 m/s</div>
+                  <span class="text-muted font-mono small">114.2 ft / min</span>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-box">
+                  <div class="font-mono text-muted small">EST. MOTOR DRIVE POWER</div>
+                  <div class="fs-2 fw-bold text-primary mt-1" id="recMotorPower">1.6 kW</div>
+                  <span class="text-muted font-mono small">Class F / Profinet</span>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-box">
+                  <div class="font-mono text-muted small">RECOMMENDED ARCHITECTURE</div>
+                  <div class="fs-6 fw-bold text-info mt-1" id="recConveyorType">Modular Plastic Belt</div>
+                  <span class="text-muted font-mono small">Low-friction wear strips</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-top border-secondary text-center">
+              <button class="btn-industrial btn-industrial-yellow w-100 justify-content-center text-center" data-bs-toggle="modal" data-bs-target="#assessmentModal">
+                <i data-lucide="file-check"></i> REQUEST FORMAL CAD PROPOSAL
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: HORIZONTAL PROCESS TIMELINE (Home 2 Specific Track) -->
+  <section class="py-5 py-lg-6 border-bottom border-secondary bg-darkest">
+    <div class="container-fluid px-lg-5">
+      <div class="section-header-center mb-5">
+        <div class="section-tag mx-auto">METHODOLOGY</div>
+        <h2 class="section-title">Turnkey 5-Stage Engineering Workflow</h2>
+        <p class="text-muted mb-0">From LiDAR scan to live production ramp-up with guaranteed milestones.</p>
+      </div>
+
+      <div class="home2-timeline-track justify-content-center">
+        <!-- Node 01 -->
+        <div class="home2-timeline-node">
+          <div class="font-mono text-muted small mb-1 text-center">STAGE 01</div>
+          <h5 class="text-primary mb-2 text-center">LiDAR 3D Scan</h5>
+          <p class="text-muted small mb-0 text-center">Point-cloud facility scanning to guarantee zero collision with facility steel.</p>
+        </div>
+
+        <!-- Node 02 -->
+        <div class="home2-timeline-node">
+          <div class="font-mono text-muted small mb-1 text-center">STAGE 02</div>
+          <h5 class="text-primary mb-2 text-center">Digital Twin</h5>
+          <p class="text-muted small mb-0 text-center">Emulate3D physics simulation verifying throughput and diverter angles.</p>
+        </div>
+
+        <!-- Node 03 -->
+        <div class="home2-timeline-node">
+          <div class="font-mono text-muted small mb-1 text-center">STAGE 03</div>
+          <h5 class="text-primary mb-2 text-center">Panel Build &amp; FAT</h5>
+          <p class="text-muted small mb-0 text-center">UL 508A panel wiring and virtual software Factory Acceptance Testing.</p>
+        </div>
+
+        <!-- Node 04 -->
+        <div class="home2-timeline-node">
+          <div class="font-mono text-muted small mb-1 text-center">STAGE 04</div>
+          <h5 class="text-primary mb-2 text-center">Laser Leveling</h5>
+          <p class="text-muted small mb-0 text-center">Millimeter 3D laser alignment and anchor torque certification on site.</p>
+        </div>
+
+        <!-- Node 05 -->
+        <div class="home2-timeline-node">
+          <div class="font-mono text-muted small mb-1 text-center">STAGE 05</div>
+          <h5 class="text-primary mb-2 text-center">SAT &amp; Handover</h5>
+          <p class="text-muted small mb-0 text-center">Live volume ramp tuning with 24/7 on-site embedded engineering support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 7: MAGAZINE-STYLE CASE HIGHLIGHTS GRID (Home 2 Specific) -->
+  <section class="py-5 py-lg-6 border-bottom border-secondary bg-surface">
+    <div class="container-fluid px-lg-5">
+      <div class="section-header-center mb-5">
+        <div class="section-tag mx-auto">COMMISSIONED DATA</div>
+        <h2 class="section-title">Verified Field Performance Highlights</h2>
+        <p class="text-muted mb-3">Real installations with measurable operational results.</p>
+        <a href="case-studies.html" class="btn-industrial btn-cad-outline-yellow mx-auto d-inline-flex">
+          EXPLORE ALL CASE STUDIES <i data-lucide="arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <!-- Story 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="magazine-story-card">
+            <div class="magazine-story-img-wrap">
+              <img src="assets/images/ecommerce_fulfillment_2.jpg" alt="Omnichannel Fulfillment Sorter">
+              <span class="badge-tech badge-tech-orange position-absolute top-0 start-0 m-3">LOGISTICS</span>
+            </div>
+            <div class="magazine-story-body">
+              <div>
+                <h5 class="text-primary mb-2 text-center">Omnichannel Micro-Fulfillment Sorting Matrix</h5>
+                <p class="text-muted small text-center">Pop-up diverter loop handling 22,000 variable polybags per hour with 0.002% error rate.</p>
+              </div>
+              <div class="pt-3 border-top border-secondary d-flex justify-content-between font-mono small w-100">
+                <span class="text-warning">+280% Capacity</span>
+                <span class="text-success">4.2 Mo Payback</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Story 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="magazine-story-card">
+            <div class="magazine-story-img-wrap">
+              <img src="assets/images/automotive_assembly_2.jpg" alt="Automotive Skid Conveyor Line">
+              <span class="badge-tech badge-tech-yellow position-absolute top-0 start-0 m-3">AUTOMOTIVE</span>
+            </div>
+            <div class="magazine-story-body">
+              <div>
+                <h5 class="text-primary mb-2 text-center">Automotive Body Stamping CDLR Runway</h5>
+                <p class="text-muted small text-center">Heavy structural channel beds moving 2,500 kg chassis through robotic weld fixtures with ±0.5 mm repeatability.</p>
+              </div>
+              <div class="pt-3 border-top border-secondary d-flex justify-content-between font-mono small w-100">
+                <span class="text-warning">99.98% Uptime</span>
+                <span class="text-info">42s Cycle Time</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Story 3 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="magazine-story-card">
+            <div class="magazine-story-img-wrap">
+              <img src="assets/images/pharma_cleanroom_1.jpg" alt="Cleanroom Vial Packaging Line">
+              <span class="badge-tech badge-tech-green position-absolute top-0 start-0 m-3">PHARMACEUTICAL</span>
+            </div>
+            <div class="magazine-story-body">
+              <div>
+                <h5 class="text-primary mb-2 text-center">ISO Class 5 Sterile Vial Transport Line</h5>
+                <p class="text-muted small text-center">Zero-particulate anti-static timing belt conveyor with 36,000 vials/hr 100% vision inspection.</p>
+              </div>
+              <div class="pt-3 border-top border-secondary d-flex justify-content-between font-mono small w-100">
+                <span class="text-success">0.0% Tipping</span>
+                <span class="text-warning">21 CFR Part 11</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 8: FULL-WIDTH IMMERSIVE FINAL CTA (Home 2 Specific) -->
+  <section class="py-5 py-lg-6 bg-darkest border-bottom border-secondary text-center">
+    <div class="container-fluid px-lg-5">
+      <div class="cad-frame p-4 p-lg-5 rounded bg-surface text-center mx-auto" style="max-width: 1000px;">
+        <span class="badge-tech badge-tech-yellow mb-3 mx-auto">TURNKEY AUTOMATION SCOPE</span>
+        <h2 class="text-primary display-6 fw-bold mb-3 text-center mx-auto" style="max-width: 780px;">Let's Size Your Automation Architecture</h2>
+        <p class="text-muted mb-4 text-center mx-auto" style="max-width: 680px;">
+          Connect directly with our senior controls and conveyor integration engineers. We will analyze your layout drawings and provide a turnkey proposal tailored to your throughput metrics.
+        </p>
+        <div class="d-flex justify-content-center">
+          <button class="btn-industrial btn-industrial-yellow" data-bs-toggle="modal" data-bs-target="#assessmentModal">
+            <i data-lucide="calculator"></i> START SYSTEM ASSESSMENT
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLEAN & STRAIGHT 4-COLUMN FOOTER WITH SOCIAL ICONS -->
+  <footer class="footer-industrial">
+    <div class="container-fluid px-lg-5">
+      <div class="row g-4 mb-5">
+        
+        <!-- Column 1: Logo + Short Description -->
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <div class="brand-icon-box" style="width:36px;height:36px;background:linear-gradient(135deg,var(--industrial-yellow),#9e791d);">
+              <i data-lucide="activity" style="width:20px;height:20px;"></i>
+            </div>
+            <span class="brand-title fs-5">VECTRO<span style="color:var(--industrial-yellow)">.</span>CONTROL</span>
+          </div>
+          <p class="text-muted small mb-4">
+            Industrial engineering and material flow systems integrator providing end-to-end design, SCADA automation, high-speed sortation, and 24/7 technical field support.
+          </p>
+          
+          <!-- Prominent Social Icons -->
+          <div class="social-icon-btn-group mb-4">
+            <a href="https://facebook.com" class="social-icon-btn" aria-label="Facebook" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="https://instagram.com" class="social-icon-btn" aria-label="Instagram" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+            </a>
+            <a href="https://linkedin.com" class="social-icon-btn" aria-label="LinkedIn" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="https://twitter.com" class="social-icon-btn" aria-label="X (Twitter)" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+            </a>
+            <a href="https://youtube.com" class="social-icon-btn" aria-label="YouTube" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"></path><polygon points="10 15 15 12 10 9 10 15" fill="currentColor"></polygon></svg>
+            </a>
+          </div>
+
+          <div class="d-flex flex-wrap gap-2">
+            <span class="badge-tech badge-tech-gray">CEMA #402</span>
+            <span class="badge-tech badge-tech-gray">UL 508A</span>
+            <span class="badge-tech badge-tech-gray">ISO 9001:2015</span>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="col-6 col-lg-2">
+          <h6 class="footer-heading">Navigation</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">01 Home Flagship</a></li>
+            <li><a href="home-2.html">02 Control Hub</a></li>
+            <li><a href="services.html">03 Engineering Services</a></li>
+            <li><a href="case-studies.html">04 Case Studies</a></li>
+            <li><a href="industries.html">05 Industries Served</a></li>
+            <li><a href="contact.html">06 Contact &amp; RFQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Control Solutions -->
+        <div class="col-6 col-lg-3">
+          <h6 class="footer-heading">Control Solutions</h6>
+          <ul class="footer-links">
+            <li><a href="services.html#system-integration">PLC / SCADA Architecture</a></li>
+            <li><a href="services.html#conveyor-design">ZPA Brushless Roller Systems</a></li>
+            <li><a href="services.html#conveyor-design">Cross-Belt Sortation Loops</a></li>
+            <li><a href="services.html#automation-robotics">AMR &amp; Robotic Palletizing</a></li>
+            <li><a href="services.html#maintenance-support">Predictive Vibration Telemetry</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Contact & Business Hours -->
+        <div class="col-lg-3">
+          <h6 class="footer-heading">Integration Centers</h6>
+          <p class="text-muted small mb-2"><i data-lucide="map-pin" class="d-inline text-warning" style="width:14px;height:14px;"></i> 4800 Industrial Pkwy, Detroit, MI 48202</p>
+          <p class="text-muted small mb-2"><i data-lucide="phone" class="d-inline text-warning" style="width:14px;height:14px;"></i> +1 (800) 555-WIRE</p>
+          <p class="text-muted small mb-2"><i data-lucide="mail" class="d-inline text-warning" style="width:14px;height:14px;"></i> systems@vectro-flow.com</p>
+          <p class="text-muted small mb-3"><i data-lucide="clock" class="d-inline text-warning" style="width:14px;height:14px;"></i> Hours: Mon-Fri 07:00 - 19:00 EST (24/7 Emergency Dispatch)</p>
+        </div>
+
+      </div>
+
+      <div class="border-top border-secondary pt-4 d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <span class="text-muted small font-mono">&copy; 2026 Vectro Conveyor &amp; Material Handling Systems Integrator. All rights reserved.</span>
+        <div class="d-flex gap-3 text-muted small font-mono">
+          <a href="#" class="text-muted">Privacy Policy</a>
+          <span>|</span>
+          <a href="#" class="text-muted">Terms of Service</a>
+          <span>|</span>
+          <a href="#" class="text-muted">CEMA Compliance</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING QUICK ASSESSMENT TRIGGER -->
+  <button class="btn-industrial btn-industrial-yellow floating-assessment-trigger rounded-circle p-3 d-none d-md-flex align-items-center justify-content-center" style="width:56px;height:56px;" data-bs-toggle="modal" data-bs-target="#assessmentModal" title="System Sizing Console">
+    <i data-lucide="calculator" style="width:24px;height:24px;"></i>
+  </button>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button class="btn-back-to-top" aria-label="Back to Top">
+    <i data-lucide="chevron-up"></i>
+  </button>
+
+  <!-- GLOBAL SYSTEM ASSESSMENT MODAL -->
+  <div class="modal fade" id="assessmentModal" tabindex="-1" aria-labelledby="assessmentModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content modal-content-industrial">
+        <div class="modal-header modal-header-industrial">
+          <div class="d-flex align-items-center gap-2">
+            <i data-lucide="sliders" class="text-warning"></i>
+            <h5 class="modal-title font-heading text-primary" id="assessmentModalLabel">System Assessment &amp; Sizing Console</h5>
+          </div>
+          <button type="button" class="btn-close btn-close-tech" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <!-- CENTERED CLICKABLE BRAND LOGO -->
+          <div class="text-center mb-4 pb-3 border-bottom border-secondary">
+            <a href="index.html" class="d-inline-flex flex-column align-items-center text-decoration-none" title="Return to Home">
+              <div class="brand-icon-box mb-2" style="width:46px;height:46px;background:linear-gradient(135deg, var(--industrial-yellow), #9e791d);">
+                <i data-lucide="layers" style="width:24px;height:24px;color:#111416;"></i>
+              </div>
+              <span class="brand-title fs-5">VECTRO<span style="color:var(--industrial-yellow)">.</span>FLOW</span>
+              <span class="brand-subtitle font-mono mt-1" style="color:var(--industrial-yellow)">SCADA CONSOLE // CLIENT &amp; SIZING PORTAL</span>
+            </a>
+          </div>
+
+          <form class="assessment-ajax-form">
+            <div class="row g-3 mb-3">
+              <div class="col-md-6">
+                <label class="form-label-tech">Required System Type</label>
+                <select class="form-select form-select-tech" required>
+                  <option value="" disabled selected>Select Material Handling System</option>
+                  <option value="belt">Modular Belt &amp; MDR Roller Conveyor</option>
+                  <option value="sorter">High-Speed Loop / Cross-Belt Sorter</option>
+                  <option value="pallet">Heavy-Duty Pallet Handling (CDLR)</option>
+                  <option value="robotics">Robotic Palletizing &amp; AMR Integration</option>
+                  <option value="overhead">Overhead Monorail / Power &amp; Free</option>
+                  <option value="turnkey">Full Turnkey Facility Retrofit</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label-tech">Target Throughput Capacity</label>
+                <input type="text" class="form-control form-control-tech" placeholder="e.g. 4,500 Units / Hour or 120 Pallets / Hr" required>
+              </div>
+            </div>
+
+            <div class="row g-3 mb-3">
+              <div class="col-md-4">
+                <label class="form-label-tech">Payload Weight (Max)</label>
+                <input type="text" class="form-control form-control-tech" placeholder="e.g. 25 kg / carton">
+              </div>
+              <div class="col-md-4">
+                <label class="form-label-tech">Approx. Line Length</label>
+                <input type="text" class="form-control form-control-tech" placeholder="e.g. 150 meters">
+              </div>
+              <div class="col-md-4">
+                <label class="form-label-tech">Environment Rating</label>
+                <select class="form-select form-select-tech">
+                  <option>Ambient Industrial (Indoor)</option>
+                  <option>Cold Storage (-25°C)</option>
+                  <option>Washdown Food Grade (SS316)</option>
+                  <option>Cleanroom (ISO Class 5)</option>
+                  <option>Explosion-Proof (ATEX / C1D1)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row g-3 mb-3">
+              <div class="col-md-6">
+                <label class="form-label-tech">Company Name</label>
+                <input type="text" class="form-control form-control-tech" placeholder="e.g. Global Logistics Corp" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label-tech">Work Email Address</label>
+                <input type="email" class="form-control form-control-tech" placeholder="engineer@company.com" required>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <label class="form-label-tech">Facility Details &amp; Operational Goals</label>
+              <textarea class="form-control form-control-tech" rows="3" placeholder="Describe package dimensions, existing bottlenecks, PLC preferences (Siemens/Rockwell), and target commissioning date..."></textarea>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center pt-2 border-top border-secondary">
+              <span class="text-muted font-mono small"><i data-lucide="shield-check" class="d-inline text-success"></i> NDA Protected &amp; CEMA Standards</span>
+              <button type="submit" class="btn-industrial btn-industrial-yellow">
+                <i data-lucide="send"></i> TRANSMIT ASSESSMENT DATA
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Conveyor Simulator Engine -->
+  <script src="assets/js/conveyor-sim.js"></script>
+  <!-- Main Script -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
