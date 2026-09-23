@@ -151,7 +151,7 @@
 html, body {
   width: 100%;
   max-width: 100%;
-  overflow-x: hidden !important;
+  overflow-x: clip !important;
   margin: 0;
   padding: 0;
 }
@@ -504,6 +504,8 @@ a:hover {
    STRAIGHT NAVBAR (DESKTOP + TABLET 1024PX + MOBILE)
    ========================================================================== */
 .navbar-industrial {
+  position: sticky;
+  top: 0;
   background-color: var(--bg-overlay);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -564,6 +566,11 @@ a:hover {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   display: block;
+}
+
+.desktop-nav-content {
+  display: flex;
+  align-items: center;
 }
 
 .nav-links-straight {
@@ -632,7 +639,7 @@ a:hover {
   background: var(--bg-surface);
   color: var(--text-primary);
   border-radius: var(--radius-sm);
-  display: flex;
+  display: none;
   align-items: center;
   justify-content: center;
   padding: 0;
@@ -645,14 +652,20 @@ a:hover {
   color: var(--signal-orange);
 }
 
-@media (min-width: 1025px) {
-  .navbar-toggler-straight {
+@media (max-width: 1250px) {
+  .desktop-nav-content {
     display: none !important;
+  }
+  .navbar-toggler-straight {
+    display: flex !important;
   }
 }
 
-@media (max-width: 1024px) {
+@media (min-width: 1251px) {
   .desktop-nav-content {
+    display: flex !important;
+  }
+  .navbar-toggler-straight {
     display: none !important;
   }
 }
