@@ -58,12 +58,13 @@
         <!-- DESKTOP NAVIGATION CONTENT (Straight Row: Links | RTL | Theme | CTA) -->
         <div class="desktop-nav-content align-items-center gap-4">
           <ul class="nav-links-straight">
-            <li><a class="nav-link-industrial active" href="index.html">01 Home</a></li>
-            <li><a class="nav-link-industrial" href="home-2.html">02 Control Hub</a></li>
-            <li><a class="nav-link-industrial" href="services.html">03 Services</a></li>
-            <li><a class="nav-link-industrial" href="case-studies.html">04 Case Studies</a></li>
-            <li><a class="nav-link-industrial" href="industries.html">05 Industries</a></li>
-            <li><a class="nav-link-industrial" href="contact.html">06 Contact</a></li>
+            <li><a class="nav-link-industrial active" href="index.html">Home</a></li>
+            <li><a class="nav-link-industrial" href="home-2.html">Control Hub</a></li>
+            <li><a class="nav-link-industrial" href="about.html">About</a></li>
+            <li><a class="nav-link-industrial" href="services.html">Services</a></li>
+            <li><a class="nav-link-industrial" href="case-studies.html">Case Studies</a></li>
+            <li><a class="nav-link-industrial" href="industries.html">Industries</a></li>
+            <li><a class="nav-link-industrial" href="contact.html">Contact</a></li>
           </ul>
 
           <div class="nav-utility-controls">
@@ -105,12 +106,13 @@
     </div>
     <div class="offcanvas-body">
       <ul class="mobile-nav-list">
-        <li><a class="mobile-nav-link active" href="index.html">01 Home Flagship</a></li>
-        <li><a class="mobile-nav-link" href="home-2.html">02 Control Hub &amp; Sizing</a></li>
-        <li><a class="mobile-nav-link" href="services.html">03 Engineering Services</a></li>
-        <li><a class="mobile-nav-link" href="case-studies.html">04 Case Studies</a></li>
-        <li><a class="mobile-nav-link" href="industries.html">05 Industries Served</a></li>
-        <li><a class="mobile-nav-link" href="contact.html">06 Contact &amp; RFQ</a></li>
+        <li><a class="mobile-nav-link active" href="index.html">Home</a></li>
+        <li><a class="mobile-nav-link" href="home-2.html">Control Hub</a></li>
+        <li><a class="mobile-nav-link" href="about.html">About Us</a></li>
+        <li><a class="mobile-nav-link" href="services.html">Engineering Services</a></li>
+        <li><a class="mobile-nav-link" href="case-studies.html">Case Studies</a></li>
+        <li><a class="mobile-nav-link" href="industries.html">Industries Served</a></li>
+        <li><a class="mobile-nav-link" href="contact.html">Contact &amp; RFQ</a></li>
       </ul>
 
       <div class="border-top border-secondary pt-4">
@@ -240,81 +242,113 @@
     </div>
   </section>
 
-  <!-- SECTION 3: KEY CAPABILITIES (Home 1 Distinct Card Compositions) -->
+  <!-- SECTION 3: KEY CAPABILITIES (Home 1 Distinct Hardware Lineup) -->
   <section class="py-5 py-lg-6 border-bottom border-secondary bg-darkest">
     <div class="container-fluid px-lg-5">
       <div class="section-header-center mb-5">
-        <div class="section-tag mx-auto">CORE COMPETENCIES</div>
-        <h2 class="section-title">End-to-End Material Flow Capabilities</h2>
-        <p class="text-muted mb-3">High-reliability hardware and intelligent routing software engineered to scale with peak volume demands.</p>
+        <div class="section-tag mx-auto">CORE HARDWARE LINEUP</div>
+        <h2 class="section-title">Engineered Material Flow Conveyor Systems</h2>
+        <p class="text-muted mb-3" style="max-width: 680px; margin-inline: auto;">
+          High-performance modular conveyors, high-speed sortation matrixes, and heavy pallet transport systems engineered to CEMA standards.
+        </p>
         <div class="d-inline-flex border border-secondary rounded p-1 bg-surface mx-auto justify-content-center">
           <button class="btn btn-sm btn-dark unit-toggle-btn active" data-unit-mode="metric">METRIC (SI)</button>
           <button class="btn btn-sm btn-dark unit-toggle-btn" data-unit-mode="imperial">IMPERIAL (US)</button>
         </div>
       </div>
 
-      <div class="row g-4">
-        <!-- Card 1 -->
-        <div class="col-md-6 col-lg-4">
-          <div class="capability-card">
-            <div class="card-tech-icon">
-              <i data-lucide="move-right" style="width: 28px; height: 28px;"></i>
+      <div class="row g-4 justify-content-center">
+        <!-- Card 1: 24V MDR -->
+        <div class="col-md-6 col-lg-3">
+          <div class="capability-card h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="split-section-img-wrap rounded mb-3" style="aspect-ratio: 16/10; overflow: hidden;">
+                <img src="assets/images/roller_conveyor_1.jpg" alt="Motorized Drive Roller Conveyor" style="width:100%; height:100%; object-fit:cover;">
+              </div>
+              <span class="badge-tech badge-tech-orange mb-2">MODULAR &amp; MDR</span>
+              <h5 class="text-primary mb-2">24V Motorized Roller (MDR)</h5>
+              <p class="text-muted small mb-3">Zero Pressure Accumulation (ZPA) brushless rollers that activate on-demand, eliminating parcel collisions and cutting idle power by 68%.</p>
             </div>
-            <span class="badge-tech badge-tech-orange mb-2">01 // MODULAR &amp; ROLLER</span>
-            <h4 class="text-primary mb-2">Motorized Roller (MDR) &amp; Belts</h4>
-            <p class="text-muted small mb-3">Zero Pressure Accumulation (ZPA) 24V DC brushless lines engineered for smooth parcel movement without product impingement.</p>
-            <table class="tech-spec-table">
+            <table class="tech-spec-table mt-auto">
               <tr>
                 <td>Max Payload:</td>
                 <td data-metric="75 kg / meter" data-imperial="50.4 lbs / foot">75 kg / meter</td>
               </tr>
               <tr>
-                <td>Max Speed:</td>
+                <td>Line Speed:</td>
                 <td data-metric="3.2 m/s" data-imperial="630 fpm">3.2 m/s</td>
               </tr>
             </table>
           </div>
         </div>
 
-        <!-- Card 2 -->
-        <div class="col-md-6 col-lg-4">
-          <div class="capability-card">
-            <div class="card-tech-icon">
-              <i data-lucide="split" style="width: 28px; height: 28px;"></i>
+        <!-- Card 2: High-Speed Sorter -->
+        <div class="col-md-6 col-lg-3">
+          <div class="capability-card h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="split-section-img-wrap rounded mb-3" style="aspect-ratio: 16/10; overflow: hidden;">
+                <img src="assets/images/diverter_sorter_1.jpg" alt="High Speed Diverter Sorter" style="width:100%; height:100%; object-fit:cover;">
+              </div>
+              <span class="badge-tech badge-tech-yellow mb-2">SORTATION MATRIX</span>
+              <h5 class="text-primary mb-2">High-Speed Loop Sorters</h5>
+              <p class="text-muted small mb-3">Continuous cross-belt loops and bi-directional steerable diverters routing irregular cartons and polybags at extreme volume.</p>
             </div>
-            <span class="badge-tech badge-tech-yellow mb-2">02 // SORTATION DYNAMICS</span>
-            <h4 class="text-primary mb-2">High-Speed Loop &amp; Cross-Belt Sorters</h4>
-            <p class="text-muted small mb-3">Ultra-high-throughput parcel and carton sortation matrix with steerable polyurethane rollers and pop-up diverters.</p>
-            <table class="tech-spec-table">
+            <table class="tech-spec-table mt-auto">
               <tr>
-                <td>Sorting Capacity:</td>
+                <td>Throughput:</td>
                 <td>Up to 38,000 PPH</td>
               </tr>
               <tr>
-                <td>Divert Accuracy:</td>
+                <td>Accuracy:</td>
                 <td>99.98% Verification</td>
               </tr>
             </table>
           </div>
         </div>
 
-        <!-- Card 3 -->
-        <div class="col-md-6 col-lg-4">
-          <div class="capability-card">
-            <div class="card-tech-icon">
-              <i data-lucide="box" style="width: 28px; height: 28px;"></i>
+        <!-- Card 3: Heavy CDLR Pallet -->
+        <div class="col-md-6 col-lg-3">
+          <div class="capability-card h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="split-section-img-wrap rounded mb-3" style="aspect-ratio: 16/10; overflow: hidden;">
+                <img src="assets/images/pallet_handling_1.jpg" alt="Heavy Duty Pallet Conveyor" style="width:100%; height:100%; object-fit:cover;">
+              </div>
+              <span class="badge-tech badge-tech-orange mb-2">HEAVY PALLET</span>
+              <h5 class="text-primary mb-2">CDLR Heavy Pallet Lines</h5>
+              <p class="text-muted small mb-3">7-gauge structural channel beds, roll-to-roll chain drives, and precision pop-up turntables engineered for harsh 3,000 kg industrial loads.</p>
             </div>
-            <span class="badge-tech badge-tech-orange mb-2">03 // HEAVY LOAD PALLET</span>
-            <h4 class="text-primary mb-2">Pallet Handling &amp; CDLR Conveyors</h4>
-            <p class="text-muted small mb-3">Heavy structural steel Chain-Driven Live Roller beds, turntable transfer stations, and vertical pallet elevators for up to 3,000 kg.</p>
-            <table class="tech-spec-table">
+            <table class="tech-spec-table mt-auto">
               <tr>
                 <td>Max Payload:</td>
                 <td data-metric="3,000 kg / pallet" data-imperial="6,614 lbs / pallet">3,000 kg / pallet</td>
               </tr>
               <tr>
-                <td>Drive System:</td>
-                <td>RC-60 / RC-80 Chain</td>
+                <td>Drive Train:</td>
+                <td>RC-60 / RC-80 Steel</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+
+        <!-- Card 4: Hygienic Washdown -->
+        <div class="col-md-6 col-lg-3">
+          <div class="capability-card h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="split-section-img-wrap rounded mb-3" style="aspect-ratio: 16/10; overflow: hidden;">
+                <img src="assets/images/food_grade_conveyor.jpg" alt="Sanitary Washdown Food Conveyor" style="width:100%; height:100%; object-fit:cover;">
+              </div>
+              <span class="badge-tech badge-tech-green mb-2">SANITARY &amp; PHARMA</span>
+              <h5 class="text-primary mb-2">Washdown Stainless Lines</h5>
+              <p class="text-muted small mb-3">SS316 sanitary cantilevered conveyor frames with IP69K drum drives designed for 15-minute complete tool-less sanitation washdown.</p>
+            </div>
+            <table class="tech-spec-table mt-auto">
+              <tr>
+                <td>Sanitary Level:</td>
+                <td>USDA / 3-A Sanitary</td>
+              </tr>
+              <tr>
+                <td>Material:</td>
+                <td>SS304 / SS316 Marine</td>
               </tr>
             </table>
           </div>
@@ -514,16 +548,16 @@
     </div>
   </section>
 
-  <!-- SECTION 8: FINAL FLAGSHIP CTA -->
-  <section class="py-5 py-lg-6 bg-surface border-bottom border-secondary text-center">
+  <!-- SECTION 8: STANDARDIZED FINAL CTA SECTION -->
+  <section class="final-cta-section text-center">
     <div class="container-fluid px-lg-5">
-      <div class="cad-frame p-4 p-lg-5 rounded bg-darkest text-center mx-auto" style="max-width: 1000px;">
+      <div class="final-cta-card">
         <span class="badge-tech badge-tech-orange mb-3 mx-auto">SYSTEM FEASIBILITY &amp; SIZING</span>
-        <h2 class="text-primary display-6 fw-bold mb-3 text-center mx-auto" style="max-width: 780px;">Ready to Optimize Your Material Flow Architecture?</h2>
-        <p class="text-muted mb-4 text-center mx-auto" style="max-width: 680px;">
-          Submit your preliminary throughput requirements, payload weights, and facility CAD files. Our senior automation engineers provide a comprehensive feasibility study and 3D layout within 24 business hours.
+        <h2 class="final-cta-title">Ready to Optimize Your Material Flow Architecture?</h2>
+        <p class="final-cta-desc">
+          Submit your preliminary throughput targets, payload dimensions, and facility drawings. Our senior automation engineers provide a comprehensive feasibility study and 3D layout within 24 business hours.
         </p>
-        <div class="d-flex flex-wrap justify-content-center gap-3 mx-auto">
+        <div class="final-cta-actions">
           <button class="btn-industrial btn-signal-orange" data-bs-toggle="modal" data-bs-target="#assessmentModal">
             <i data-lucide="sliders"></i> REQUEST SYSTEM ASSESSMENT
           </button>
@@ -582,12 +616,13 @@
         <div class="col-6 col-lg-2">
           <h6 class="footer-heading">Navigation</h6>
           <ul class="footer-links">
-            <li><a href="index.html">01 Home Flagship</a></li>
-            <li><a href="home-2.html">02 Control Hub</a></li>
-            <li><a href="services.html">03 Engineering Services</a></li>
-            <li><a href="case-studies.html">04 Case Studies</a></li>
-            <li><a href="industries.html">05 Industries Served</a></li>
-            <li><a href="contact.html">06 Contact &amp; RFQ</a></li>
+            <li><a href="index.html">Home (Flagship)</a></li>
+            <li><a href="home-2.html">Control Hub &amp; Sizing</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Engineering Services</a></li>
+            <li><a href="case-studies.html">Case Studies</a></li>
+            <li><a href="industries.html">Industries Served</a></li>
+            <li><a href="contact.html">Contact &amp; RFQ</a></li>
           </ul>
         </div>
 

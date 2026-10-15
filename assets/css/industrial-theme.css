@@ -475,7 +475,11 @@ a:hover {
   font-family: var(--font-mono);
   font-size: 11.5px;
   color: var(--text-muted);
-  padding: 6px 0;
+  height: 38px;
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  padding: 0;
   z-index: 1040;
 }
 
@@ -502,6 +506,7 @@ a:hover {
 
 /* ==========================================================================
    STRAIGHT NAVBAR (DESKTOP + TABLET 1024PX + MOBILE)
+   Consistent 74px height from header through final CTA
    ========================================================================== */
 .navbar-industrial {
   position: sticky;
@@ -510,14 +515,20 @@ a:hover {
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--border-color);
-  padding: 12px 0;
-  transition: var(--transition);
+  height: 74px;
+  min-height: 74px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  transition: background-color 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
   z-index: 1030;
 }
 
 .navbar-industrial.sticky-nav {
   box-shadow: var(--nav-shadow);
-  padding: 8px 0;
+  height: 74px;
+  min-height: 74px;
+  padding: 0;
 }
 
 .navbar-container-straight {
@@ -589,7 +600,7 @@ a:hover {
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: var(--text-secondary) !important;
-  padding: 8px 12px !important;
+  padding: 8px 10px !important;
   position: relative;
   border-radius: var(--radius-sm);
   transition: var(--transition);
@@ -652,7 +663,7 @@ a:hover {
   color: var(--signal-orange);
 }
 
-@media (max-width: 1250px) {
+@media (max-width: 1200px) {
   .desktop-nav-content {
     display: none !important;
   }
@@ -661,7 +672,7 @@ a:hover {
   }
 }
 
-@media (min-width: 1251px) {
+@media (min-width: 1201px) {
   .desktop-nav-content {
     display: flex !important;
   }
@@ -755,17 +766,66 @@ a:hover {
   }
 }
 
-.btn-signal-orange {
+/* ==========================================================================
+   PRIMARY CTAs - BRAND SIGNAL ORANGE (WCAG AAA WHITE TEXT GUARANTEED)
+   ========================================================================== */
+.btn-signal-orange,
+.btn-signal-orange *,
+.btn-signal-orange:visited,
+.btn-signal-orange:visited *,
+.btn-signal-orange:hover,
+.btn-signal-orange:hover *,
+.btn-signal-orange:focus,
+.btn-signal-orange:focus *,
+.btn-signal-orange:active,
+.btn-signal-orange:active *,
+.btn-primary,
+.btn-primary *,
+.btn-primary:visited,
+.btn-primary:visited *,
+.btn-primary:hover,
+.btn-primary:hover *,
+.btn-primary:focus,
+.btn-primary:focus *,
+.btn-primary:active,
+.btn-primary:active *,
+a.btn-signal-orange,
+button.btn-signal-orange {
   background-color: var(--signal-orange);
-  color: #ffffff !important;
+  color: #FFFFFF !important;
+  fill: #FFFFFF !important;
   box-shadow: 0 4px 18px var(--signal-orange-glow);
 }
 
-.btn-signal-orange:hover {
+.btn-signal-orange svg,
+.btn-signal-orange i[data-lucide],
+.btn-primary svg,
+.btn-primary i[data-lucide] {
+  color: #FFFFFF !important;
+  stroke: #FFFFFF !important;
+}
+
+.btn-signal-orange:hover,
+.btn-primary:hover {
   background-color: var(--signal-orange-hover);
-  color: #ffffff !important;
+  color: #FFFFFF !important;
   transform: translateY(-2px);
-  box-shadow: 0 6px 25px rgba(228, 119, 50, 0.45);
+  box-shadow: 0 6px 25px rgba(255, 119, 41, 0.45);
+}
+
+[data-theme="light"] .btn-signal-orange,
+[data-theme="light"] .btn-signal-orange *,
+[data-theme="light"] .btn-primary,
+[data-theme="light"] .btn-primary * {
+  color: #FFFFFF !important;
+  fill: #FFFFFF !important;
+}
+
+[data-theme="light"] .btn-signal-orange svg,
+[data-theme="light"] .btn-signal-orange i[data-lucide],
+[data-theme="light"] .btn-primary svg,
+[data-theme="light"] .btn-primary i[data-lucide] {
+  stroke: #FFFFFF !important;
 }
 
 .btn-industrial-yellow {
@@ -804,6 +864,68 @@ a:hover {
   background: var(--industrial-yellow-light);
   color: var(--industrial-yellow) !important;
   border-color: var(--industrial-yellow-hover);
+}
+
+/* ==========================================================================
+   STANDARDIZED FINAL CTA SECTION
+   Consistent height, container padding, vertical rhythm, and brand typography
+   ========================================================================== */
+.final-cta-section {
+  padding: clamp(64px, 7vw, 96px) 0;
+  background-color: var(--bg-surface);
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+  position: relative;
+  overflow: hidden;
+}
+
+.final-cta-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: clamp(36px, 5vw, 64px) clamp(24px, 4vw, 56px);
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-deep);
+  text-align: center;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.final-cta-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--signal-orange), #ff9e58, var(--signal-orange));
+}
+
+.final-cta-title {
+  font-family: var(--font-heading);
+  font-size: clamp(26px, 3.2vw, 42px);
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+  letter-spacing: -0.02em;
+}
+
+.final-cta-desc {
+  font-size: clamp(15px, 1.3vw, 17px);
+  color: var(--text-muted);
+  max-width: 680px;
+  margin: 0 auto 32px auto;
+  line-height: 1.6;
+}
+
+.final-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
 }
 
 .badge-tech {
@@ -2114,5 +2236,127 @@ h1,
     max-width: 320px;
     margin-inline: auto;
   }
+}
+
+/* ==========================================================================
+   ABOUT PAGE & EXTENDED INDUSTRIAL COMPONENTS
+   ========================================================================== */
+.about-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  background: var(--signal-orange-light);
+  border: 1px solid var(--signal-orange);
+  border-radius: var(--radius-sm);
+  color: var(--signal-orange);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.about-stat-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 24px 20px;
+  text-align: center;
+  height: 100%;
+  transition: var(--transition);
+}
+
+.about-stat-box:hover {
+  border-color: var(--signal-orange);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card);
+}
+
+.team-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: var(--transition);
+}
+
+.team-card:hover {
+  border-color: var(--signal-orange);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card);
+}
+
+.team-card-img-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 11;
+  overflow: hidden;
+  background: var(--bg-secondary);
+}
+
+.team-card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.team-card:hover .team-card-img-wrap img {
+  transform: scale(1.04);
+}
+
+.team-card-body {
+  padding: 22px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cert-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  text-align: center;
+  height: 100%;
+  transition: var(--transition);
+}
+
+.cert-card:hover {
+  border-color: var(--signal-orange);
+  box-shadow: var(--shadow-card);
+}
+
+.facility-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.facility-card-img-wrap {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  position: relative;
+}
+
+.facility-card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.facility-card-body {
+  padding: 24px;
+  flex-grow: 1;
 }
 
